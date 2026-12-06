@@ -167,7 +167,7 @@ h4{
 }
 
 .carousel{
-    /* padding: 0px max(calc(50% - 720px), 50px); */
+    padding: 0px max(calc(50% - 720px), 50px);
 }
 
 .carousel_slider{
@@ -261,6 +261,7 @@ h4{
     line-height: 120%;
     border-radius: 10px;
     background-color: rgba(78, 164, 135, 1);
+    transform: rotateZ(-13.67deg);
 }
 
 .pro-tipps-header > img{
