@@ -1,12 +1,17 @@
 *{
     margin: 0;
     box-sizing: border-box;
+    font-size: 16px;
 }
 
 body{
     height: 100vh;
     display: flex;
     flex-direction: column;
+}
+
+main{
+    padding: 0px max(calc(50% - 720px), 120px);
 }
 
 .headline{
@@ -161,11 +166,18 @@ h4{
     color: rgba(84, 55, 13, 1);
 }
 
+.carousel{
+    /* padding: 0px max(calc(50% - 720px), 50px); */
+}
+
 .carousel_slider{
     height: 440px;
-    width: 1300px;
+    /* width: 1300px; */
+    /* padding: 0px max(calc(50% - 720px), 50px); */
     display: flex;
-    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
 }
 
 .carousel_slider_element{
@@ -186,4 +198,136 @@ h4{
 
 .carousel_slider_element:hover~.carousel_slider_element{
     transform: perspective(250px) rotateY(-20deg) translateX(20px);
+}
+
+.text-one{
+    height: 145px;
+    width: 1200px;
+    padding: 80px 80px;
+    gap: 88px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgba(61, 61, 61, 1);
+}
+
+.text-one > p{
+    line-height: 120%;
+}
+
+.text-list{
+    height: 260px;
+    width: 1000px;
+    padding: 128px 80px 88px 120px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgba(61, 61, 61, 1);
+}
+
+.text-list > p{
+    line-height: 120%;
+}
+
+.text-list > ol li{
+    line-height: 120%;
+}
+
+.pro-tipps-area{
+    height: 400px;
+    width: 1150px;
+    padding: 128px 120px;
+}
+
+.pro-tipps-header{
+    height: 66px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Palanquin';
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: rgba(241, 201, 83, 1);
+    line-height: 120%;
+    border-radius: 10px;
+    background-color: rgba(78, 164, 135, 1);
+}
+
+.pro-tipps-header > img{
+    height: 42.2px;
+    width: 43.75px;
+}
+
+.pro-tipps-box{
+    height: 195px;
+    width: 1100px;
+    padding: 26px 16px 24px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Palanquin';
+    font-size: 1.75rem;
+    font-weight: 400;
+    border-radius: 30px;
+    background-color: rgba(78, 164, 135, 0.2);
+}
+
+.pro-tipps-box > ol li{
+    line-height: 120%;
+}
+
+.text-two{
+    height: 232px;
+    width: 1200px;
+    padding: 128px 80px 128px 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgba(61, 61, 61, 1);
+}
+
+.text-two > p{
+    line-height: 120%;
+}
+
+.share-area{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.share-button{
+    height: 50px;
+    width: 160px;
+    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px;
+    background-color: rgba(78, 164, 135, 1);
+}
+
+.share-button > p{
+    font-family: 'Arima';
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: rgba(241, 201, 83, 1);
+    letter-spacing: 5%;
+    line-height: 120%;
 }
