@@ -1,24 +1,24 @@
 *{
     margin: 0;
     box-sizing: border-box;
-    font-size: 16px;
 }
 
 body{
+    font-size: 16px;
+}
+
+.hero{
     height: 100vh;
+    padding: 0px max(calc(50% - 720px), 0px);
     display: flex;
     flex-direction: column;
 }
 
-main{
-    padding: 0px max(calc(50% - 720px), 120px);
-}
-
 .headline{
-    width: 1200px;
     padding: 80px 80px;
     display: flex;
-    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
     gap: 40px;
 }
 
@@ -157,6 +157,7 @@ h3{
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 
 h4{
@@ -167,13 +168,11 @@ h4{
 }
 
 .carousel{
-    padding: 0px max(calc(50% - 720px), 50px);
+    padding-bottom: 64px;
 }
 
 .carousel_slider{
     height: 440px;
-    /* width: 1300px; */
-    /* padding: 0px max(calc(50% - 720px), 50px); */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -201,10 +200,8 @@ h4{
 }
 
 .text-one{
-    height: 145px;
-    width: 1200px;
-    padding: 80px 80px;
-    gap: 88px;
+    padding-top: 88px;
+    /* padding-bottom: 88px; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -213,15 +210,14 @@ h4{
     font-size: 1.5rem;
     font-weight: 400;
     color: rgba(61, 61, 61, 1);
-}
-
-.text-one > p{
     line-height: 120%;
 }
 
+/* .text-one > p{
+    line-height: 120%;
+} */
+
 .text-list{
-    height: 260px;
-    width: 1000px;
     padding: 128px 80px 88px 120px;
     gap: 20px;
     display: flex;
@@ -243,8 +239,6 @@ h4{
 }
 
 .pro-tipps-area{
-    height: 400px;
-    width: 1150px;
     padding: 128px 120px;
 }
 
@@ -277,7 +271,7 @@ h4{
     align-items: center;
     justify-content: center;
     font-family: 'Palanquin';
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     font-weight: 400;
     border-radius: 30px;
     background-color: rgba(78, 164, 135, 0.2);
