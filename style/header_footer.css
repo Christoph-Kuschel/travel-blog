@@ -1,7 +1,7 @@
 header{
     height: 128px;
     width: 100%;
-    padding: 28px 80px;
+    padding: 28px 0px;
     background-color: rgba(78, 164, 135, 1);
 }
 
@@ -25,38 +25,64 @@ header{
     font-family: 'Arima';
     font-size: 1.5rem;
     font-weight: 700;
-    
 }
 
+
 .nav-header > a{
-    gap: 10px;
-    color: rgba(248, 245, 235, 1);
+    position: relative;
+    display: inline-block;
+    color: #FFFFFF;
     text-decoration: none;
+    transition: color 0.2s;
 }
 
 .nav-header > a:active{
-    color: rgba(241, 201, 83, 1);
+    color: #F2C94C;
 }
 
-.highlights-hover-line{
-    position: relative;
-    display: inline-block;
-    text-decoration: none;
-}
+/* Hover-Animation*/
 
-.highlights-hover-line:hover::after{
+
+.nav-header > a::after{
     content: '';
     position: absolute;
-    top: 20px;
-    left: -2px;
-    width: 150px;
-    height: 13.32px;
-    border: 3px;
-
-    background-image: url("../assets/icon/highlights-hover-header.svg");
+    top: 100%;
+    left: -4px;
+    width: 0;
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    transition: width 0.4s ease;
+}
 
+
+.highlights-hover-line::after{
+    height: 18px;
+    background-image: url("../assets/icon/highlights-hover-header.svg");
+    background-size: 121px 18px;
+}
+
+.faq-hover-line::after{
+    height: 9px;
+    background-image: url("../assets/icon/faq-hover-header.svg");
+    background-size: 56px 9px;
+}
+
+.contact-hover-line::after{
+    height: 11px;
+    background-image: url("../assets/icon/contact-hover-header.svg");
+    background-size: 92px 11px;
+}
+
+
+.highlights-hover-line:hover::after{
+    width: 121px;
+}
+
+.faq-hover-line:hover::after{
+    width: 56px;
+}
+
+.contact-hover-line:hover::after{
+    width: 92px;
 }
 
 
@@ -133,3 +159,171 @@ footer {
     display: block;
 }
 
+
+/* Menü unten nur auf dem Handy sichtbar */
+
+.tab-bar {
+    display: none;
+}
+
+
+/*RESPONSIVE: Header und Footer*/
+
+/* TABLET: bis 1260px  */
+
+@media (max-width: 1260px) {
+
+    header {
+        padding: 28px 0px;
+    }
+
+    .header-menue {
+        padding-left: 0;
+        gap: 72px;
+    }
+
+    footer {
+        padding: 40px;
+    }
+
+    .footer-links {
+        margin-left: 48px;
+        gap: 40px;
+    }
+
+    /* kein Zeilenumbruch in "Travel Blog 2026" */
+    .copyright-icon {
+        white-space: nowrap;
+    }
+}
+
+
+/*  KLEINES TABLET: bis 900px  */
+
+@media (max-width: 900px) {
+
+    footer {
+        padding: 40px 24px;
+    }
+
+    .footer-links {
+        margin-left: 24px;
+        gap: 16px;
+    }
+
+    .media {
+        gap: 12px;
+    }
+
+    .media img {
+        height: 28px;
+    }
+}
+
+
+/* HANDY: bis 600px */
+
+@media (max-width: 600px) {
+
+    /* Platz unten frei lassen, damit das feste Menü nichts verdeckt */
+    body {
+        padding-bottom: 88px;
+    }
+
+    /* Header: nur das Logo in der Mitte */
+    header {
+        height: 70px;
+        padding: 0;
+    }
+
+    .header-menue {
+        height: 70px;
+        padding: 0;
+        justify-content: center;
+    }
+
+    .header-menue > img {
+        width: 52px;
+    }
+
+    /* Das Menü oben verschwinde und ist jetzt unten in der gelben Leiste */
+    .nav-header {
+        display: none;
+    }
+
+    
+    footer {
+        height: auto;
+        padding: 30px 24px 26px 24px;
+        flex-wrap: wrap;
+        row-gap: 6px;
+    }
+
+    .footer-links {
+        order: 1;
+        width: 100%;
+        flex-direction: column;
+        margin-left: 0;
+        gap: 6px;
+    }
+
+    .copyright-icon {
+        order: 2;
+        white-space: nowrap;
+    }
+
+    .copyright-icon img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .media {
+        order: 3;
+        gap: 17px;
+    }
+
+    .media img {
+        height: 24px;
+    }
+
+    /* Gelbe Menüleiste unten, bleibt immer sichtbar */
+    .tab-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        z-index: 10;
+        width: 100%;
+        height: 88px;
+        padding: 0 11px;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #F2C94C;
+    }
+
+    .tab-bar img {
+        display: block;
+        height: 36px;
+        width: auto;
+    }
+}
+
+
+/*  HANDYS: bis 360px  */
+
+@media (max-width: 360px) {
+
+    footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .media {
+        gap: 10px;
+    }
+
+    .media img {
+        height: 22px;
+    }
+}
