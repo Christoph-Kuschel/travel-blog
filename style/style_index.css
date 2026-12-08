@@ -1,6 +1,11 @@
+:root {
+  interpolate-size: allow-keywords;
+}
+
 *{
     margin: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 main {
@@ -10,8 +15,9 @@ main {
 /* FAQ */
 .faq-headline {
   display: flex;
+  flex-direction: row;
   justify-content: center;
-  align-items: center;
+  align-items: start;
   gap: 8px;
   padding-bottom: 48px;
 }
@@ -25,7 +31,7 @@ main {
   color: rgba(78, 164, 135, 1);
   font-weight: 700;
   font-size: 52px;
-  line-height: 120%;
+  line-height: 100%;
 }
 
 .faq-section {
@@ -97,16 +103,12 @@ details[open] .faq-trigger {
 
 details::details-content {
   block-size: 0;
-  transition:
-    block-size 1s,
-    content-visibility 1s;
-  transition-behavior: allow-discrete;
+  overflow: clip;
+  transition: 
+    block-size 0.5s ease-in-out,
+    content-visibility 1s allow-discrete;
 }
 
 details[open]::details-content {
   block-size: auto;
-}
-
-.faq-content {
-  transition: all 1s ease-in-out;
 }

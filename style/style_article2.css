@@ -1,0 +1,605 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body {
+    margin: 0;
+    font-size: 24px;
+    line-height: 29px;
+    color: #1E1E1E;
+    background-color: #FFFFFF;
+}
+
+/* maximal 1200px breit */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Oberer Bereich */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 82px;
+}
+
+.hero-text {
+    width: 900px;
+    padding-top: 7px;
+}
+
+.main-top {
+    font-size: 42px;
+    line-height: 52px;
+    margin-top: -3px;
+    color: #4EA387;
+}
+
+.hero h1 {
+    max-width: 880px;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 78px;
+    color: #F2C94C;
+}
+
+.description {
+    max-width: 880px;
+    margin-top: 10px;
+    font-size: 28px;
+    line-height: 30.5px;
+    color: #2A2309;
+}
+
+/* Infos:*/
+.headline-data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px 32px;
+    margin-top: 38px;
+}
+
+/* .date++*/
+.headline-data > div {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.headline-data img {
+    width: 18px;
+    height: 18px;
+}
+
+.headline-data p {
+    font-size: 16px;
+    color: #2A2309;
+}
+
+
+/*Steckbrief*/
+
+.author-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 272px;
+    margin-right: 4px;
+    padding: 16px 16px 16px 16px;
+    border-radius: 30px;
+    background-color: #DBEDE7;
+}
+
+/* Foto der Autorin */
+.author-card > img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.author-text {
+    text-align: center;
+}
+
+.author-name {
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 18px;
+    color: #353420;
+}
+
+.job {
+    font-family: 'Arima';
+    font-size: 18px;
+    line-height: 18px;
+    color: #4B4D3C;
+}
+
+.author-description {
+    margin-top: 18px;
+    font-size: 16px;
+    line-height: 18px;
+    text-align: left;
+    color: #3D3F2D;
+}
+
+
+/*Artikeltext*/
+
+.content {
+    padding-top: 45px;
+    padding-bottom: 80px;
+    letter-spacing: 0.2px;
+}
+
+/* Abstand unter jedem Absatz und jeder liste */
+.content p,
+.content ul {
+    margin: 0 0 32px 0;
+}
+
+.bullets {
+    max-width: 980px;
+    padding-left: 33px;
+}
+
+/* Die Punkte etwas kleiner machen */
+.bullets li::marker {
+    font-size: 16px;
+}
+
+
+/*Video */
+
+.video {
+    display: block;
+    width: 932px;
+    height: 520px;
+    margin: 56px auto 87px auto;
+    border: none;
+    border-radius: 48px;
+    gap:10px;
+}
+
+
+/* Pro tipp */
+
+.pro-tips {
+    position: relative;
+    width: 1080px;
+    margin-top: 123px;
+    margin-left: 84px;
+    padding: 24px 10px 24px 34px;
+    border-radius: 28px;
+    background-color: #DBEDE7;
+    color: #17261F;
+}
+
+/* Das grüne schild */
+.pro-tips-badge {
+    position: absolute;
+    top: -50px;
+    left: -42px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 62px;
+    padding: 0 22px 0 18px;
+    border-radius: 10px;
+    background-color: #4EA387;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 28px;
+    color: #F2C94C;
+    transform: rotate(-12deg);
+}
+
+.pro-tips-badge img {
+    width: 34px;
+    height: 34px;
+}
+
+.pro-tips ol {
+    margin: 0;
+    padding-left: 19px;
+}
+
+.pro-tips a {
+    font-weight: 700;
+    color: #4EA387;
+    text-decoration: none;
+}
+
+.pro-tips a:hover {
+    text-decoration: underline;
+}
+
+
+/* Teilen */
+
+.share {
+    position: relative;
+    margin-top: 88px;
+    text-align: center;
+}
+
+.content .share p {
+    margin: 0;
+    font-family: 'Arima';
+    font-size: 24px;
+    line-height: 28.5px;
+    color: #2A1802;
+}
+
+/* Hülle um Pfeil + Button */
+.share-action {
+    position: relative;
+    display: inline-block;
+    margin-top: 47px;
+}
+
+/* Gelber Pfeil links neben dem Button */
+.share-arrow {
+    position: absolute;
+    top: -60px;
+    left: -158px;
+    width: 92px;
+}
+
+.share-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 46px;
+    padding: 0 30px;
+    border: none;
+    border-radius: 23px;
+    background-color: #4EA387;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 24px;
+    color: #F2C94C;
+    cursor: pointer;
+    transition: gap 0.3s, box-shadow 0.2s;
+}
+
+/* Hover  */
+.share-button:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.share-button img {
+    width: 24px;
+    height: 24px;
+    transition: width 0.3s, opacity 0.3s;
+}
+
+/* Share-Animation */
+
+/* Icon + LinkedIn/WhatsApp */
+.share-links {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-16px, -50%);
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+}
+
+.share-links img {
+    width: 24px;
+    height: 24px;
+}
+
+.share-links-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.share-links-list a {
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 22px;
+    color: #4EA387;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.share-links-list a:hover {
+    color: #2F7A61;
+}
+
+/* :focus-within = sobald der Button angeklickt ist */
+
+/* 1. Das gelbe Icon im Button verschwindet */
+.share-action:focus-within .share-button {
+    gap: 0;
+}
+
+.share-action:focus-within .share-button img {
+    width: 0;
+    opacity: 0;
+}
+
+/* 2. Icon + Links gleiten von links herein */
+.share-action:focus-within .share-links {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, -50%);
+}
+
+
+/* RESPONSIVE */
+
+/*  TABLET: bis 1260px  */
+
+@media (max-width: 1260px) {
+
+    .container {
+        padding: 0 40px;
+    }
+
+    /* Titel und Steckbrief untereinander */
+    .hero {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero h1,
+    .description {
+        max-width: none;
+    }
+
+    /* Steckbrief Foto links, Text rechts */
+    .author-card {
+        flex-direction: row;
+        gap: 28px;
+        width: 100%;
+        margin-right: 0;
+        padding: 24px 28px;
+    }
+
+    .author-card > img {
+        margin-bottom: 0;
+    }
+
+    .author-text {
+        text-align: left;
+    }
+
+    .author-description {
+        max-width: 620px;
+        margin-top: 10px;
+    }
+
+    /* Video passt sich der Breite an */
+    .video {
+        width: 100%;
+        height: 52vw;
+    }
+
+    .pro-tips {
+        width: auto;
+        margin-left: 40px;
+    }
+}
+
+
+/* HANDY: bis 600px */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+        line-height: 19px;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero {
+        gap: 26px;
+        padding-top: 24px;
+    }
+
+    .hero-text {
+        padding-top: 0;
+    }
+
+    .main-top {
+        margin-top: 0;
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+    .description {
+        font-size: 18px;
+        line-height: 22px;
+        letter-spacing: 0.1px;
+    }
+
+    /* 2 Einträge pro Reihe */
+    .headline-data {
+        gap: 9px 0;
+        margin-top: 20px;
+    }
+
+    .headline-data > div {
+        width: 50%;
+    }
+
+    /* Steckbrief, wieder untereinander und zentriert */
+    .author-card {
+        flex-direction: column;
+        gap: 0;
+        padding: 16px;
+    }
+
+    .author-card > img {
+        width: 112px;
+        height: 112px;
+        margin-bottom: 18px;
+    }
+
+    .author-text {
+        text-align: center;
+    }
+
+    .author-name,
+    .job {
+        font-size: 16px;
+        line-height: 19px;
+    }
+
+    .author-description {
+        margin: 16px -6px 0 -6px;
+        font-size: 16px;
+        line-height: 19px;
+        text-align: center;
+    }
+
+    /* Artikeltext */
+    .content {
+        padding-top: 40px;
+        padding-bottom: 40px;
+        letter-spacing: 0;
+    }
+
+    .content p,
+    .content ul {
+        margin: 0 2px 24px 0;
+    }
+
+    .bullets {
+        max-width: none;
+        padding-left: 24px;
+    }
+
+    .video {
+        margin: 0 0 24px 0;
+        border-radius: 24px;
+    }
+
+    /* Pro tipps */
+    .pro-tips {
+        margin-top: 84px;
+        margin-left: 0;
+        padding: 24px 16px 20px 16px;
+        border-radius: 20px;
+    }
+
+    .pro-tips-badge {
+        top: -56px;
+        left: 4px;
+        gap: 7px;
+        height: 50px;
+        padding: 0 18px 0 14px;
+        border-radius: 8px;
+        font-size: 22px;
+        transform: rotate(-8deg);
+    }
+
+    .pro-tips-badge img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .pro-tips ol {
+        padding-left: 18px;
+    }
+
+    /* Teilen */
+    .share {
+        margin-top: 36px;
+    }
+
+    .content .share p {
+        font-size: 18px;
+        line-height: 23px;
+    }
+
+    .share-action {
+        margin-top: 36px;
+    }
+
+    .share-arrow {
+        top: -36px;
+        left: -78px;
+        width: 44px;
+    }
+
+    /* Share-Links */
+    .share-links {
+        gap: 6px;
+        margin-left: 6px;
+    }
+
+    .share-links-list a {
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+
+/* HANDYS: bis 360px */
+
+@media (max-width: 360px) {
+
+    
+    .headline-data {
+        gap: 9px 16px;
+    }
+
+    .headline-data > div {
+        width: auto;
+    }
+
+
+    .share-links {
+        top: 100%;
+        left: 50%;
+        margin-left: 0;
+        transform: translate(-50%, 0);
+    }
+
+    .share-action:focus-within .share-links {
+        transform: translate(-50%, 12px);
+    }
+
+    
+    .share-links-list {
+        flex-direction: row;
+        gap: 16px;
+    }
+
+    
+    .share {
+        padding-bottom: 50px;
+    }
+}
