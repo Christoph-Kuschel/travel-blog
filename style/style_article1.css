@@ -1,21 +1,20 @@
 *{
     margin: 0;
     box-sizing: border-box;
-}
-
-body{
-    font-size: 16px;
+    line-height: 120%;
 }
 
 .hero{
-    height: 100vh;
-    padding: 0px max(calc(50% - 720px), 0px);
+    /* height: 100vh; */
+    /* max-width: 1200px; */
+    margin: auto;
+    padding: 88px 120px;
     display: flex;
     flex-direction: column;
 }
 
 .headline{
-    padding: 80px 80px;
+    
     display: flex;
     align-items: center;
     justify-content: center;
@@ -153,6 +152,7 @@ h3{
 }
 
 .carousel{
+    padding-top: 80px;
     gap: 64px;
     display: flex;
     flex-direction: column;
@@ -168,6 +168,7 @@ h4{
 }
 
 .carousel{
+    margin-top: 88px;
     padding-bottom: 64px;
 }
 
@@ -201,11 +202,9 @@ h4{
 
 .text-one{
     padding-top: 88px;
-    /* padding-bottom: 88px; */
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     font-family: 'Palanquin';
     font-size: 1.5rem;
     font-weight: 400;
@@ -213,17 +212,11 @@ h4{
     line-height: 120%;
 }
 
-/* .text-one > p{
-    line-height: 120%;
-} */
-
 .text-list{
-    padding: 128px 80px 88px 120px;
+    padding: 128px 80px 88px 80px;
     gap: 20px;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
     font-family: 'Palanquin';
     font-size: 1.5rem;
     font-weight: 400;
@@ -231,6 +224,7 @@ h4{
 }
 
 .text-list > p{
+    text-align: left;
     line-height: 120%;
 }
 
@@ -239,7 +233,9 @@ h4{
 }
 
 .pro-tipps-area{
-    padding: 128px 120px;
+    height: 260px;
+    width: 1130px;
+    padding: 88px 80px;
 }
 
 .pro-tipps-header{
@@ -259,13 +255,13 @@ h4{
 }
 
 .pro-tipps-header > img{
-    height: 42.2px;
-    width: 43.75px;
+    height: 50px;
+    width: 50px;
 }
 
 .pro-tipps-box{
     height: 195px;
-    width: 1100px;
+    width: 1000px;
     margin-left: 47px;
     padding: 26px 16px 24px 16px;
     display: flex;
@@ -284,11 +280,9 @@ h4{
 }
 
 .text-two{
-    /* height: 232px;
-    width: 1200px; */
-    padding: 128px 80px 128px 120px;
+    margin-top: 80px;
+    padding: 128px 0px;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
     font-family: 'Palanquin';
@@ -299,6 +293,8 @@ h4{
 }
 
 .share-area{
+    height: 155px;
+    padding-top: 88px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -318,12 +314,16 @@ h4{
 .share-command > img{
     height: 65px;
     width: 107px;
+    margin-top: -10px;
+    margin-left: -200px;
     border-radius: 3px;
 }
 
 .share-button{
     height: 50px;
     width: 160px;
+    margin-top: 40px;
+    margin-left: 40px;
     padding: 0px 24px;
     gap: 10px;
     display: flex;
