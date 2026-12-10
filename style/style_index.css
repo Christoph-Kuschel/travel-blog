@@ -13,14 +13,18 @@ main {
 }
 
 
+
+
+
+
 /* Highlights-Überschrift */
 .highlights-head {
   display: flex;
-  flex-direction: column;  
-  align-items: center;      
-  gap: 24px;                
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
   max-width: 979px;
-  margin: 0 auto 88px;      
+  margin: 0 auto 88px;
 }
 
 /* Icon und Highlights nebeneinander */
@@ -194,8 +198,8 @@ main {
 /* MOBILE: 320px bis 768px */
 @media (max-width: 768px) {
 
-    .highlights-head {
-    margin-bottom: 32px;   
+  .highlights-head {
+    margin-bottom: 32px;
   }
 
   .highlights-title img {
@@ -208,73 +212,70 @@ main {
   }
 
   .highlights-head p {
-    display: none;      
+    display: none;
   }
 
 
   .slider-radiobuttons {
     width: calc(100% - 40px);
   }
-    .slide {
-      padding: 93px 14px;
-    }
 
-    .text {
-      width: 100%;
-      padding: 16px;
-    }
-
-    .text h3 {
-      font-size: 28px;
-    }
-
-    .text p {
-      font-size: 20px;
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .punkte {
-      bottom: 29px;
-      gap: 22px;
-    }
-
-    .punkt {
-      width: 28px;
-      height: 28px;
-      border-radius: 28px;
-    }
-
-    #s1:checked~.punkte .p1,
-    #s2:checked~.punkte .p2,
-    #s3:checked~.punkte .p3,
-    #s4:checked~.punkte .p4 {
-      width: 40px;
-    }
-
-    /* Welcher Teil vom Bild zu sehen ist (0% = links, 100% = rechts) */
-    .slide1 {
-      background-position: 30% center;
-    }
-
-    .slide2 {
-      background-position: 50% center;
-    }
-
-    .slide3 {
-      background-position: 45% center;
-    }
-
-    .slide4 {
-      background-position: 60% center;
-    }
+  .slide {
+    padding: 93px 14px;
   }
 
+  .text {
+    width: 100%;
+    padding: 16px;
+  }
 
+  .text h3 {
+    font-size: 28px;
+  }
 
+  .text p {
+    font-size: 20px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
 
+  .punkte {
+    bottom: 29px;
+    gap: 22px;
+  }
+
+  .punkt {
+    width: 28px;
+    height: 28px;
+    border-radius: 28px;
+  }
+
+  #s1:checked~.punkte .p1,
+  #s2:checked~.punkte .p2,
+  #s3:checked~.punkte .p3,
+  #s4:checked~.punkte .p4 {
+    width: 40px;
+  }
+
+  /* Welcher Teil vom Bild zu sehen ist (0% = links, 100% = rechts) */
+  .slide1 {
+    background-position: 30% center;
+  }
+
+  .slide2 {
+    background-position: 50% center;
+  }
+
+  .slide3 {
+    background-position: 45% center;
+  }
+
+  .slide4 {
+    background-position: 60% center;
+  }
+}
 
 
 
@@ -300,6 +301,7 @@ main {
 
 .faq-headline h2 {
   color: rgba(78, 164, 135, 1);
+  font-family: Arima;
   font-weight: 700;
   font-size: 52px;
   line-height: 100%;
@@ -369,6 +371,7 @@ details[open] .faq-trigger {
   font-family: "Palanquin";
   font-weight: 500;
   font-size: 16px;
+  line-height: 120%;
   color: rgba(84, 55, 13, 1);
 }
 
@@ -382,4 +385,76 @@ details::details-content {
 
 details[open]::details-content {
   block-size: auto;
+}
+
+/* Responsiv */
+
+@media screen and (min-width:1200px) {
+  .faq-section {
+    padding: 0px max(calc(50% - 720px));
+  }
+}
+
+@media screen and (min-width: 480px) and (max-width:769px) {
+  .faq-headline {
+    padding-bottom: 32px;
+  }
+
+  .faq-headline h2 {
+    font-size: 40px;
+  }
+
+  .faq-headline img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .faq-question {
+    font-size: 16px;
+  }
+
+  .faq-wrapper {
+    gap: 16px;
+  }
+}
+
+@media screen and (max-width:480px) {
+  .faq-headline {
+    padding-bottom: 32px;
+  }
+
+  .faq-headline h2 {
+    font-size: 40px;
+  }
+
+  .faq-headline img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .faq-question {
+    font-size: 16px;
+  }
+
+  .faq-wrapper {
+    gap: 16px;
+  }
+}
+
+
+
+
+
+/* Responsiv index */
+
+@media screen and (min-width: 481px) and (max-width: 1280px) {
+  main {
+    padding: 48px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  main {
+    padding: 16px;
+  }
 }
