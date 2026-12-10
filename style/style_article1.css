@@ -13,15 +13,23 @@ body{
     padding: 88px 120px;
     display: flex;
     flex-direction: column;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    padding: 24px 15px;
+}
 }
 
+
 .headline{
-    
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 40px;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    /* height: 670px; */
+    flex-direction: column;
 }
+}
+
 
 .headlines-info-box{
     height: 335px;
@@ -31,6 +39,11 @@ body{
     gap: 8px;
     font-family: 'Palanquin';
     color: rgba(84, 55, 13, 1);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 248px;
+    width: 345px;
+    align-items: center;
+}
 }
 
 .headlines-info-box > p{
@@ -38,6 +51,9 @@ body{
     font-size: 2rem;
     font-weight: 400;
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    font-size: 1.125rem;
+}
 }
 
 .headline-box{
@@ -51,6 +67,9 @@ h2{
     font-weight: 600;
     color: rgba(78, 164, 135, 1);
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    font-size: 1.25rem;
+}
 }
 
 h3{
@@ -59,6 +78,9 @@ h3{
     font-weight: 700;
     color: rgba(241, 201, 83, 1);
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    font-size: 2.5rem;
+}
 }
 
 .headline-data{
@@ -73,6 +95,13 @@ h3{
     font-weight: 400;
     color: rgba(84, 55, 13, 1);
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 46px;
+    width: 345px;
+    padding-top: 10px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
 }
 
 .headline-data div{
@@ -112,6 +141,12 @@ h3{
     align-items: center;
     border-radius: 30px;
     background-color: rgba(78, 146, 135, 0.2);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 328px;
+    width: 345px;
+    margin-top: 80px;
+    padding: 16px 8px;
+}
 }
 
 .author-area > img{
@@ -124,6 +159,9 @@ h3{
     flex-direction: column;
     align-items: center;
     gap: 12px;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    width: 329px;
+}
 }
 
 .author-info{
@@ -134,6 +172,9 @@ h3{
     font-family: 'Arima';
     font-size: 1.125rem;
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    font-size: 1rem;
+}
 }
 
 .author-name{
@@ -151,15 +192,27 @@ h3{
     font-size: 1rem;
     font-weight: 400;
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 114px;
+    width: 329px;
+    text-align: center;
+}
 }
 
 .carousel{
+    margin-top: 88px;
     padding-top: 80px;
+    padding-bottom: 64px;
     gap: 64px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    margin-top: 40px;
+    padding-top: 40px;
+    gap: 24px;
+}
 }
 
 h4{
@@ -167,11 +220,9 @@ h4{
     font-size: 2rem;
     font-weight: 600;
     color: rgba(84, 55, 13, 1);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    font-size: 1.25rem;
 }
-
-.carousel{
-    margin-top: 88px;
-    padding-bottom: 64px;
 }
 
 .carousel_slider{
@@ -180,6 +231,9 @@ h4{
     align-items: center;
     justify-content: center;
     /* gap: 20px; */
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    display: none;
+}
 }
 
 .carousel_slider_element{
@@ -202,6 +256,132 @@ h4{
     transform: perspective(250px) rotateY(-20deg) translateX(20px);
 }
 
+.slider_a{
+    display: none;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    position: relative;
+    height: 293px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-radius: 16px;
+    background-color: black;
+    overflow: hidden;
+}
+}
+
+.slider_a input{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    z-index: 2;
+}
+}
+
+.slider_a_wrapper{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    z-index: 1;
+    position: absolute;
+    height: 100%;
+    width: 500%;
+    display: flex;
+    transition: all 1s ease-in-out;
+}
+}
+
+.slider_a_element{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 100%;
+    width: calc(100% / 5);
+}
+}
+
+.element_one{
+    background-color: aquamarine;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    
+}
+}
+
+.element_two{
+    background-color: brown;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    
+}
+}
+
+.element_three{
+    background-color: goldenrod;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    
+}
+}
+
+.element_four{
+    background-color: goldenrod;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    
+}
+}
+
+.element_five{
+    background-color: goldenrod;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    
+}
+}
+
+.slider_a input[value="one"]:checked~.slider_a_wrapper{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    transform: translateX(calc(100% / 5));
+}
+}
+
+.slider_a input[value="two"]:checked~.slider_a_wrapper{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    transform: translateX(0);
+}
+}
+
+.slider_a input[value="three"]:checked~.slider_a_wrapper{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    transform: translateX(calc(100% / 5));
+}
+}
+
+.slider_a input[value="four"]:checked~.slider_a_wrapper{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    transform: translateX(calc(100% / 5));
+}
+}
+
+.slider_a input[value="five"]:checked~.slider_a_wrapper{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    transform: translateX(calc(100% / 5));
+}
+}
+
+.slider_a input[type="radio"]:checked{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 22px;
+    width: 40px;
+    border-radius: 50px;
+    background-color: rgba(78, 164, 135, 1);
+    accent-color: rgba(78, 164, 135, 1);
+
+}
+}
+
+.slider_a input[type="radio"]{
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 22px;
+    width: 22px;
+    padding: 10px;
+    gap: 8px;
+    border-radius: 50px;
+    accent-color: rgba(78, 164, 135, 0.3);
+}
+}
+
 .text-one{
     padding-top: 88px;
     display: flex;
@@ -212,6 +392,10 @@ h4{
     font-weight: 400;
     color: rgba(61, 61, 61, 1);
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    padding-top: 40px;
+    font-size: 1rem;
+}
 }
 
 .text-list{
@@ -223,6 +407,11 @@ h4{
     font-size: 1.5rem;
     font-weight: 400;
     color: rgba(61, 61, 61, 1);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    padding: 40px 8px;
+    font-size: 1rem;
+    color: rgba(84, 55, 13, 1);
+}
 }
 
 .text-list > p{
@@ -232,12 +421,20 @@ h4{
 
 .text-list > ol li{
     line-height: 120%;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    
+}
 }
 
 .pro-tipps-area{
     height: 260px;
     width: 1130px;
     padding: 88px 80px;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 309px;
+    width: 343px;
+    padding: 32px 8px;
+}
 }
 
 .pro-tipps-header{
@@ -254,6 +451,10 @@ h4{
     border-radius: 10px;
     background-color: rgba(78, 164, 135, 1);
     transform: rotateZ(-13.67deg);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    width: 196px;
+    transform: rotateZ(-12deg);
+}
 }
 
 .pro-tipps-header > img{
@@ -275,6 +476,13 @@ h4{
     font-weight: 400;
     border-radius: 30px;
     background-color: rgba(78, 164, 135, 0.2);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 238px;
+    width: 343px;
+    margin-left: 0;
+    padding: 24px 16px;
+    font-size: 1rem;
+}
 }
 
 .pro-tipps-box > ol li{
@@ -292,6 +500,12 @@ h4{
     font-weight: 400;
     line-height: 120%;
     color: rgba(61, 61, 61, 1);
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    margin-top: 32px;
+    padding: 40px 8px;
+    font-size: 1rem;
+    color: rgba(84, 55, 13, 1);
+}
 }
 
 .share-area{
@@ -304,7 +518,13 @@ h4{
     font-family: 'Arima';
     font-size: 1.5rem;
     font-weight: 500;
-    
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 140px;
+    padding-top: 48px;
+    padding-bottom: 88px;
+    font-size: 1.125rem;
+    color: rgba(84, 55, 13, 1);
+}
 }
 
 .share-command{
@@ -319,6 +539,11 @@ h4{
     margin-top: -10px;
     margin-left: -200px;
     border-radius: 3px;
+@media screen and (min-width: 375px) and (max-width: 500px) {
+    height: 31px;
+    width: 50px;
+    margin-left: 0;
+}
 }
 
 .share-button{
