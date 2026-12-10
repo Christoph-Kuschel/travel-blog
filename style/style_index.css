@@ -2,15 +2,286 @@
   interpolate-size: allow-keywords;
 }
 
-*{
-    margin: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+* {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 main {
   padding: 120px;
 }
+
+
+/* Highlights-Überschrift */
+.highlights-head {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;      
+  gap: 24px;                
+  max-width: 979px;
+  margin: 0 auto 88px;      
+}
+
+/* Icon und Highlights nebeneinander */
+.highlights-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.highlights-title img {
+  width: 48px;
+  height: 48px;
+}
+
+.highlights-title h2 {
+  font-family: "Arima";
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.2;
+  color: #4EA487;
+}
+
+.highlights-head p {
+  font-family: "Palanquin";
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.1;
+  color: #54370D;
+  text-align: center;
+}
+
+
+/* Der Rahmen um alles */
+.slider-radiobuttons {
+  margin: 0 auto;
+  position: relative;
+  width: calc(100% - 80px);
+  max-width: 1200px;
+  height: 530px;
+  border-top-right-radius: 100px;
+  overflow: hidden;
+}
+
+.slider-radiobuttons input {
+  display: none;
+}
+
+
+.streifen {
+  display: flex;
+  width: 400%;
+  height: 100%;
+  transition: transform 1s ease;
+}
+
+
+.slide {
+  display: block;
+  text-decoration: none;
+  color: white;
+  width: 25%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  padding: 54px 38px;
+}
+
+/* Die Bilder */
+.slide1 {
+  background-image: url("../assets/img/woman-beach.png");
+}
+
+.slide2 {
+  background-image: url("../assets/img/copenhagen.jpg");
+}
+
+.slide3 {
+  background-image: url("../assets/img/Pattaya-Pulse.jpg");
+}
+
+.slide4 {
+  background-image: url("../assets/img/mountain-fuji.jpg");
+}
+
+/* Der Kasten mit dem Text */
+.text {
+  width: 880px;
+  max-width: 100%;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  color: white;
+}
+
+.text h3 {
+  margin-bottom: 8px;
+  font-family: "Palanquin Dark";
+  font-size: 48px;
+  line-height: 1;
+}
+
+.text p {
+  font-family: "Palanquin";
+  font-size: 28px;
+  line-height: 1;
+}
+
+
+.punkte {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.punkt {
+  width: 16px;
+  height: 16px;
+  border-radius: 16px;
+  background: white;
+  cursor: pointer;
+  transition: width 0.3s;
+}
+
+
+
+/* wohin der Streifen rutscht */
+#s1:checked~.streifen {
+  transform: translateX(0);
+}
+
+#s2:checked~.streifen {
+  transform: translateX(-25%);
+}
+
+#s3:checked~.streifen {
+  transform: translateX(-50%);
+}
+
+#s4:checked~.streifen {
+  transform: translateX(-75%);
+}
+
+/* Der passende Punkt wird gelb und länglich */
+#s1:checked~.punkte .p1,
+#s2:checked~.punkte .p2,
+#s3:checked~.punkte .p3,
+#s4:checked~.punkte .p4 {
+  width: 36px;
+  background: #F1C953;
+}
+
+/* Rsponsiv : 769px bis 1300px */
+@media (max-width: 1300px) {
+
+  .text h3 {
+    font-size: 40px;
+  }
+
+  .text p {
+    font-size: 24px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* MOBILE: 320px bis 768px */
+@media (max-width: 768px) {
+
+    .highlights-head {
+    margin-bottom: 32px;   
+  }
+
+  .highlights-title img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .highlights-title h2 {
+    font-size: 40px;
+  }
+
+  .highlights-head p {
+    display: none;      
+  }
+
+
+  .slider-radiobuttons {
+    width: calc(100% - 40px);
+  }
+    .slide {
+      padding: 93px 14px;
+    }
+
+    .text {
+      width: 100%;
+      padding: 16px;
+    }
+
+    .text h3 {
+      font-size: 28px;
+    }
+
+    .text p {
+      font-size: 20px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .punkte {
+      bottom: 29px;
+      gap: 22px;
+    }
+
+    .punkt {
+      width: 28px;
+      height: 28px;
+      border-radius: 28px;
+    }
+
+    #s1:checked~.punkte .p1,
+    #s2:checked~.punkte .p2,
+    #s3:checked~.punkte .p3,
+    #s4:checked~.punkte .p4 {
+      width: 40px;
+    }
+
+    /* Welcher Teil vom Bild zu sehen ist (0% = links, 100% = rechts) */
+    .slide1 {
+      background-position: 30% center;
+    }
+
+    .slide2 {
+      background-position: 50% center;
+    }
+
+    .slide3 {
+      background-position: 45% center;
+    }
+
+    .slide4 {
+      background-position: 60% center;
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
 
 /* FAQ */
 .faq-headline {
@@ -104,7 +375,7 @@ details[open] .faq-trigger {
 details::details-content {
   block-size: 0;
   overflow: clip;
-  transition: 
+  transition:
     block-size 0.5s ease-in-out,
     content-visibility 1s allow-discrete;
 }
