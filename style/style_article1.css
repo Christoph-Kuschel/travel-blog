@@ -16,20 +16,21 @@ body{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     padding: 24px 15px;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    padding: 40px 20px;
 }
-
+}
 
 .headline{
     display: flex;
     align-items: center;
     justify-content: center;
+    margin: 0 auto;
     gap: 40px;
-@media screen and (min-width: 375px) and (max-width: 500px) {
-    /* height: 670px; */
+@media screen and (min-width: 375px) and (max-width: 600px) {
     flex-direction: column;
 }
 }
-
 
 .headlines-info-box{
     height: 335px;
@@ -44,6 +45,11 @@ body{
     width: 345px;
     align-items: center;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    height: 335px;
+    width: 550px;
+    align-items: center;
+}
 }
 
 .headlines-info-box > p{
@@ -53,6 +59,9 @@ body{
     line-height: 120%;
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 1.125rem;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    font-size: 1.5rem;
 }
 }
 
@@ -70,6 +79,9 @@ h2{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 1.25rem;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    font-size: 2rem;
+}
 }
 
 h3{
@@ -80,6 +92,9 @@ h3{
     line-height: 120%;
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 2.5rem;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    font-size: 3.25rem;
 }
 }
 
@@ -101,6 +116,12 @@ h3{
     padding-top: 10px;
     gap: 10px;
     flex-wrap: wrap;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    height: 19px;
+    width: 550px;
+    padding-top: 10px;
+    gap: 10px;
 }
 }
 
@@ -145,6 +166,12 @@ h3{
     height: 328px;
     width: 345px;
     margin-top: 80px;
+    padding: 16px 8px;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    height: 400px;
+    width: 345px;
+    margin-top: 50px;
     padding: 16px 8px;
 }
 }
@@ -214,6 +241,11 @@ h3{
     padding-bottom: 0;
     gap: 24px;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
 }
 
 h4{
@@ -224,6 +256,9 @@ h4{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 1.25rem;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    margin: 0 auto;
+}
 }
 
 .carousel_slider{
@@ -231,8 +266,7 @@ h4{
     display: flex;
     align-items: center;
     justify-content: center;
-    /* gap: 20px; */
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     display: none;
 }
 }
@@ -263,6 +297,17 @@ h4{
     position: relative;
     height: 400px;
     width: 200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    position: relative;
+    height: 400px;
+    width: 300px;
+    margin: 0 auto;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -271,7 +316,7 @@ h4{
 }
 
 .slider_a input[type="radio"]{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     display: none;
 } 
 }
@@ -287,10 +332,20 @@ h4{
     align-self: flex-start;
     transition: all 1s ease-in-out;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    z-index: 1;
+    position: absolute;
+    height: 293px;
+    width: 500%;
+    margin-top: 10px;
+    display: flex;
+    align-self: flex-start;
+    transition: all 1s ease-in-out;
+}
 }
 
 .slider_a_element{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     height: 100%;
     width: calc(100% / 5);
     border-radius: 16px;
@@ -298,7 +353,7 @@ h4{
 }
 
 .slider-page-indicators{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -308,7 +363,7 @@ h4{
 }
 
 .slider-page-indicators label{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     display: inline-block;
     height: 22px;
     width: 22px;
@@ -323,45 +378,45 @@ h4{
 #three:checked ~ .slider-page-indicators label[for="three"],
 #four:checked ~ .slider-page-indicators label[for="four"],
 #five:checked ~ .slider-page-indicators label[for="five"]{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     width: 40px;
     background-color: rgba(78, 164, 135, 1);
 }   
 }
 
 .slider_a input[value="one"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     transform: translateX(40%);
 }
 }
 
 .slider_a input[value="two"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     transform: translateX(20%);
 }
 }
 
 .slider_a input[value="three"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     transform: translateX(0%);
 }
 }
 
 .slider_a input[value="four"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     transform: translateX(-20%);
 }
 }
 
 .slider_a input[value="five"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     transform: translateX(-40%);
 }
 }
 
 
 .slider_a input[type="radio"]{
-@media screen and (min-width: 375px) and (max-width: 500px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     height: 22px;
     width: 22px;
     padding: 10px;
@@ -385,6 +440,10 @@ h4{
     padding-top: 20px;
     font-size: 1rem;
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    padding-top: 20px;
+    font-size: 1.25rem;
+}
 }
 
 .text-list{
@@ -401,6 +460,11 @@ h4{
     font-size: 1rem;
     color: rgba(84, 55, 13, 1);
 }
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    padding: 70px 8px;
+    font-size: 1.25rem;
+    color: rgba(84, 55, 13, 1);
+}
 }
 
 .text-list > p{
@@ -410,19 +474,23 @@ h4{
 
 .text-list > ol li{
     line-height: 120%;
-@media screen and (min-width: 375px) and (max-width: 500px) {
-    
-}
 }
 
 .pro-tipps-area{
     height: 260px;
     width: 1130px;
     padding: 88px 80px;
+    margin: 0 auto;
 @media screen and (min-width: 375px) and (max-width: 500px) {
     height: 309px;
     width: 343px;
     padding: 32px 8px;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    height: 309px;
+    width: 343px;
+    padding: 32px 8px;
+    margin: 0;
 }
 }
 
@@ -442,6 +510,12 @@ h4{
     transform: rotateZ(-13.67deg);
 @media screen and (min-width: 375px) and (max-width: 500px) {
     width: 196px;
+    margin-top: -10px;
+    transform: rotateZ(-12deg);
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    width: 196px;
+    margin-top: -10px;
     transform: rotateZ(-12deg);
 }
 }
@@ -469,8 +543,15 @@ h4{
     height: 238px;
     width: 343px;
     margin-left: 0;
-    padding: 24px 16px;
+    padding: 24px 0px;
     font-size: 1rem;
+}
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    height: 238px;
+    width: 520px;
+    margin-left: 0;
+    padding: 24px 16px;
+    font-size: 1.125rem;
 }
 }
 
@@ -495,67 +576,175 @@ h4{
     font-size: 1rem;
     color: rgba(84, 55, 13, 1);
 }
-}
-
-.share-area{
-    height: 155px;
-    padding-top: 88px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Arima';
-    font-size: 1.5rem;
-    font-weight: 500;
-@media screen and (min-width: 375px) and (max-width: 500px) {
-    height: 140px;
-    padding-top: 48px;
-    padding-bottom: 88px;
-    font-size: 1.125rem;
+@media screen and (min-width: 501px) and (max-width: 600px) {
+    margin-top: 20px;
+    padding: 40px 8px;
+    font-size: 1.25rem;
     color: rgba(84, 55, 13, 1);
 }
 }
 
-.share-command{
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.share {
+    position: relative;
+    margin-top: 88px;
+    text-align: center;
+@media screen and (max-width: 360px) {
+    padding-bottom: 50px;
 }
-
-.share-command > img{
-    height: 65px;
-    width: 107px;
-    margin-top: -10px;
-    margin-left: -200px;
-    border-radius: 3px;
-@media screen and (min-width: 375px) and (max-width: 500px) {
-    height: 31px;
-    width: 50px;
-    margin-left: 0;
+@media screen and (max-width: 600px) {
+    margin-top: 36px;
 }
 }
 
-.share-button{
-    height: 50px;
-    width: 160px;
-    margin-top: 40px;
-    margin-left: 40px;
-    padding: 0px 24px;
-    gap: 10px;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    border-radius: 40px;
-    background-color: rgba(78, 164, 135, 1);
-}
-
-.share-button > p{
+.share p {
+    margin: 0;
     font-family: 'Arima';
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: rgba(241, 201, 83, 1);
-    letter-spacing: 5%;
-    line-height: 120%;
+    font-size: 24px;
+    line-height: 28.5px;
+    color: #2A1802;
+@media screen and (max-width: 600px) {
+    font-size: 18px;
+    line-height: 23px;
+} 
 }
+
+/* Hülle um Pfeil + Button */
+.share-action {
+    position: relative;
+    display: inline-block;
+    margin-top: 47px;
+@media screen and (max-width: 600px) {
+    margin-top: 36px;
+}
+    
+
+}
+
+/* Gelber Pfeil links neben dem Button */
+.share-arrow {
+    position: absolute;
+    top: -60px;
+    left: -158px;
+    width: 92px;
+@media screen and (max-width: 600px) {
+    top: -36px;
+    left: -78px;
+    width: 44px;
+}  
+}
+
+.share-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 46px;
+    padding: 0 30px;
+    border: none;
+    border-radius: 23px;
+    background-color: #4EA387;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 24px;
+    color: #F2C94C;
+    cursor: pointer;
+    transition: gap 0.3s, box-shadow 0.2s;
+}
+
+/* Hover  */
+.share-button:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.share-button img {
+    width: 24px;
+    height: 24px;
+    transition: width 0.3s, opacity 0.3s;
+}
+
+/* Share-Animation */
+
+/* Icon + LinkedIn/WhatsApp */
+.share-links {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-16px, -50%);
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+@media screen and (max-width: 360px) {
+    top: 100%;
+    left: 50%;
+    margin-left: 0;
+    transform: translate(-50%, 0);
+}
+@media screen and (max-width: 600px) {
+    gap: 6px;
+    margin-left: 6px;
+}  
+}
+
+
+.share-links img {
+    width: 24px;
+    height: 24px;
+}
+
+.share-links-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+@media screen and (max-width: 360px) {
+    flex-direction: row;
+    gap: 16px;
+}
+}
+
+.share-links-list a {
+    font-family: 'Arima';
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 22px;
+    color: #4EA387;
+    text-decoration: underline;
+    transition: color 0.2s;
+@media screen and (max-width: 360px) {
+    font-size: 16px;
+    line-height: 20px;
+}  
+}
+
+.share-links-list a:hover {
+    color: #2F7A61;
+}
+
+/* :focus-within = sobald der Button angeklickt ist */
+
+/* 1. Das gelbe Icon im Button verschwindet */
+.share-action:focus-within .share-button {
+    gap: 0;
+}
+
+.share-action:focus-within .share-button img {
+    width: 0;
+    opacity: 0;
+}
+
+/* 2. Icon + Links gleiten von links herein */
+.share-action:focus-within .share-links {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, -50%);
+@media screen and (max-width: 360px) {
+    transform: translate(-50%, 12px);
+}
+}
+
+
+
 
