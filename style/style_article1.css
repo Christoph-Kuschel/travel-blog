@@ -16,8 +16,11 @@ body{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     padding: 24px 15px;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     padding: 40px 20px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    padding: 60px 30px;
 }
 }
 
@@ -27,7 +30,7 @@ body{
     justify-content: center;
     margin: 0 auto;
     gap: 40px;
-@media screen and (min-width: 375px) and (max-width: 600px) {
+@media screen and (min-width: 375px) and (max-width: 1300px) {
     flex-direction: column;
 }
 }
@@ -45,9 +48,14 @@ body{
     width: 345px;
     align-items: center;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     height: 335px;
     width: 550px;
+    align-items: center;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    height: 335px;
+    width: 750px;
     align-items: center;
 }
 }
@@ -60,8 +68,11 @@ body{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 1.125rem;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     font-size: 1.5rem;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    font-size: 1.75rem;
 }
 }
 
@@ -79,8 +90,11 @@ h2{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 1.25rem;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     font-size: 2rem;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    font-size: 2.25rem;
 }
 }
 
@@ -93,8 +107,11 @@ h3{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 2.5rem;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     font-size: 3.25rem;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    font-size: 3.75rem;
 }
 }
 
@@ -117,7 +134,7 @@ h3{
     gap: 10px;
     flex-wrap: wrap;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     height: 19px;
     width: 550px;
     padding-top: 10px;
@@ -168,9 +185,15 @@ h3{
     margin-top: 80px;
     padding: 16px 8px;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     height: 400px;
     width: 345px;
+    margin-top: 50px;
+    padding: 16px 8px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    height: 400px;
+    width: 360px;
     margin-top: 50px;
     padding: 16px 8px;
 }
@@ -178,6 +201,9 @@ h3{
 
 .author-area > img{
     width: 120px;
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    margin-top: 20px;
+}
 }
 
 .author-text{
@@ -188,6 +214,13 @@ h3{
     gap: 12px;
 @media screen and (min-width: 375px) and (max-width: 500px) {
     width: 329px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    width: 329px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 340px;
+    margin-top: 20px;
 }
 }
 
@@ -224,10 +257,16 @@ h3{
     width: 329px;
     text-align: center;
 }
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 350px;
+    text-align: center;
+}
 }
 
 .carousel{
     margin-top: 88px;
+    margin-left: auto;
+    margin-right: auto;
     padding-top: 80px;
     padding-bottom: 64px;
     gap: 64px;
@@ -241,7 +280,12 @@ h3{
     padding-bottom: 0;
     gap: 24px;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
     margin-top: 40px;
     margin-left: auto;
     margin-right: auto;
@@ -256,7 +300,10 @@ h4{
 @media screen and (min-width: 375px) and (max-width: 500px) {
     font-size: 1.25rem;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    margin: 0 auto;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
     margin: 0 auto;
 }
 }
@@ -273,7 +320,7 @@ h4{
 
 .carousel_slider_element{
     z-index: 1;
-    width: 250px;
+    width: 260px;
     height: 80%;
     border-radius: 16px;
     box-shadow: -9px 5px 20px 0px rgba(0, 0, 0, 0.25);
@@ -284,7 +331,7 @@ h4{
 
 .carousel_slider_element:hover{
     z-index: 2;
-    transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.5) scaleY(1.2);
+    transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.0) scaleY(1.0);
 }
 
 .carousel_slider_element:hover~.carousel_slider_element{
@@ -303,10 +350,20 @@ h4{
     align-items: flex-end;
     overflow: hidden;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     position: relative;
-    height: 400px;
+    height: 450px;
     width: 300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    position: relative;
+    height: 600px;
+    width: 450px;
     margin: 0 auto;
     display: flex;
     justify-content: center;
@@ -332,10 +389,20 @@ h4{
     align-self: flex-start;
     transition: all 1s ease-in-out;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     z-index: 1;
     position: absolute;
     height: 293px;
+    width: 500%;
+    margin-top: 10px;
+    display: flex;
+    align-self: flex-start;
+    transition: all 1s ease-in-out;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    z-index: 1;
+    position: absolute;
+    height: 450px;
     width: 500%;
     margin-top: 10px;
     display: flex;
@@ -440,14 +507,17 @@ h4{
     padding-top: 20px;
     font-size: 1rem;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     padding-top: 20px;
     font-size: 1.25rem;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    padding-top: 40px;
 }
 }
 
 .text-list{
-    padding: 128px 80px 88px 80px;
+    padding: 128px 40px 88px 40px;
     gap: 20px;
     display: flex;
     flex-direction: column;
@@ -460,9 +530,13 @@ h4{
     font-size: 1rem;
     color: rgba(84, 55, 13, 1);
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     padding: 70px 8px;
     font-size: 1.25rem;
+    color: rgba(84, 55, 13, 1);
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    padding: 70px 8px;
     color: rgba(84, 55, 13, 1);
 }
 }
@@ -480,17 +554,20 @@ h4{
     height: 260px;
     width: 1130px;
     padding: 88px 80px;
-    margin: 0 auto;
 @media screen and (min-width: 375px) and (max-width: 500px) {
     height: 309px;
     width: 343px;
     padding: 32px 8px;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     height: 309px;
     width: 343px;
     padding: 32px 8px;
-    margin: 0;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    height: 309px;
+    width: 700px;
+    padding: 32px 8px;
 }
 }
 
@@ -513,10 +590,13 @@ h4{
     margin-top: -10px;
     transform: rotateZ(-12deg);
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     width: 196px;
     margin-top: -10px;
     transform: rotateZ(-12deg);
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    margin-top: -10px;
 }
 }
 
@@ -546,12 +626,19 @@ h4{
     padding: 24px 0px;
     font-size: 1rem;
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     height: 238px;
-    width: 520px;
-    margin-left: 0;
-    padding: 24px 16px;
+    width: 500px;
+    margin-left: 10px;
+    padding: 24px 8px;
     font-size: 1.125rem;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    height: 238px;
+    width: 660px;
+    margin-left: 30px;
+    padding: 24px 16px;
+    font-size: 1.25rem;
 }
 }
 
@@ -576,10 +663,15 @@ h4{
     font-size: 1rem;
     color: rgba(84, 55, 13, 1);
 }
-@media screen and (min-width: 501px) and (max-width: 600px) {
+@media screen and (min-width: 501px) and (max-width: 768px) {
     margin-top: 20px;
     padding: 40px 8px;
     font-size: 1.25rem;
+    color: rgba(84, 55, 13, 1);
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    margin-top: 60px;
+    padding: 40px 16px;
     color: rgba(84, 55, 13, 1);
 }
 }
@@ -616,8 +708,6 @@ h4{
 @media screen and (max-width: 600px) {
     margin-top: 36px;
 }
-    
-
 }
 
 /* Gelber Pfeil links neben dem Button */
@@ -687,7 +777,6 @@ h4{
     margin-left: 6px;
 }  
 }
-
 
 .share-links img {
     width: 24px;
