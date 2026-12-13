@@ -12,7 +12,534 @@ main {
   padding: 120px;
 }
 
+/* HERO */
+.hero-section {
+  width: 100%;
+  /* max-width: 1440px; */
+  height: 515px;
 
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 99%;
+
+  background-image: url(../assets/img/ballons.png);
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-color: rgba(241, 201, 83, 1);
+
+  z-index: 0;
+
+  animation: hintergrundNachOben 1.3s ease-in 3.5s forwards;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+}
+
+.svg-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+}
+
+.layer-1 {
+  background-image: url(../assets/img/yellow-curtain-big.svg);
+  background-size: cover;
+  background-position: center;
+
+  z-index: 5;
+
+  animation:
+    /* vorhangZiehtNachLinks 0.15s ease-in-out 1.8s forwards, */
+    vorhangAusblenden 0.9s ease-in-out 2.2s forwards;
+}
+
+.layer-2 {
+  background-image: url(../assets/img/yellow-curtain-middle.svg);
+  background-size: 100% 100%;
+  background-position: center;
+
+  z-index: 4;
+  opacity: 0;
+
+  animation:
+    vorhangEinblenden 0.15s ease-in-out 2s forwards,
+    vorhangAusblenden 1s ease-in-out 3.5s forwards,
+    vorhangZiehtNachLinks 2.3s ease-in-out 2.2s forwards;
+}
+
+.layer-3 {
+  background-image: url(../assets/img/yellow-curtain-small.svg);
+  background-size: 100% 100%;
+  background-position: center;
+
+  z-index: 3;
+  opacity: 0;
+
+  animation:
+    vorhangEinblenden 0.9s ease-in-out 3.1s forwards,
+    vorhangZiehtNachLinks 2.3s ease-in-out 2.2s forwards;
+}
+
+.text-block {
+  max-width: 345px;
+
+  opacity: 1;
+
+  animation: textZiehtNachLinks 1.3s ease-out 2.2s forwards;
+}
+
+.text-block h1 {
+  font-family: Arima;
+  font-size: 60px;
+  font-weight: 700;
+  color: rgba(84, 55, 13, 1);
+
+  padding-bottom: 32px;
+
+  opacity: 0;
+
+  animation: ueberschriftKommtVonUnten 0.6s ease-in-out 0.2s forwards;
+}
+
+.text-block p {
+  font-family: Palanquin;
+  font-size: 28px;
+  font-weight: 500;
+  color: rgba(84, 55, 13, 1);
+  line-height: 110%;
+
+  opacity: 0;
+
+  animation: textEinblenden 0.8s ease-out 1.4s forwards;
+}
+
+.siegel-wrapper {
+  position: absolute;
+  left: -30%;
+  bottom: -30%;
+  z-index: 6;
+  opacity: 0;
+
+  width: 160px;
+  height: 160px;
+
+  animation: siegelEinfliegen 1s ease-out 3.5s forwards;
+}
+
+.siegel-bg,
+.siegel-flag,
+.siegel-text {
+  position: absolute;
+  top: -30px;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: block;
+}
+
+.siegel-bg {
+  z-index: 1;
+}
+
+.siegel-flag {
+  z-index: 2;
+
+  transform: scale(0.32);
+  transform-origin: center;
+}
+
+.siegel-text {
+  z-index: 3;
+
+  transform: scale(0.8);
+  transform-origin: center;
+
+  animation: siegelDrehen 25s linear infinite;
+}
+
+@keyframes ueberschriftKommtVonUnten {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes textEinblenden {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes vorhangZiehtNachLinks {
+  0% {
+    transform: translateX(0);
+  }
+
+  30% {
+    transform: translateX(-20%);
+  }
+
+  60% {
+    transform: translateX(-20%);
+  }
+
+  100% {
+    transform: translateX(-25%);
+  }
+}
+
+@keyframes textZiehtNachLinks {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-135%);
+  }
+}
+
+@keyframes vorhangAusblenden {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes vorhangEinblenden {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes siegelEinfliegen {
+  0% {
+    opacity: 0;
+    transform: translateY(100px) scale(0.3);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes siegelDrehen {
+  from {
+    transform: scale(0.8) rotate(0deg);
+  }
+
+  to {
+    transform: scale(0.8) rotate(360deg);
+  }
+}
+
+@keyframes hintergrundNachOben {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Responsiv */
+
+@media screen and (min-width: 1440px) {
+  .hero-test {
+    padding: 0px max(calc(50% - 720px));
+  }
+}
+
+@media screen and (min-width: 1300px) and (max-width: 1399px) {
+  .text-block {
+    padding-left: 28px;
+  }
+
+  .siegel-wrapper {
+    left: -30%;
+    bottom: -35%;
+  }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1299px) {
+  .text-block {
+    padding-left: 16px;
+  }
+
+  .text-block h1 {
+    font-size: 52px;
+    padding-bottom: 16px;
+  }
+
+  .text-block p {
+    font-size: 28px;
+  }
+
+  .siegel-wrapper {
+    left: 15%;
+    bottom: -35%;
+  }
+
+  @keyframes vorhangZiehtNachLinks {
+    0% {
+      transform: translateX(0);
+    }
+
+    30% {
+      transform: translateX(-20%);
+    }
+
+    60% {
+      transform: translateX(-20%);
+    }
+
+    100% {
+      transform: translateX(-22%);
+    }
+  }
+
+  @keyframes textZiehtNachLinks {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-95%);
+    }
+  }
+}
+
+@media screen and (min-width: 900px) and (max-width: 1023px) {
+  .hero-section {
+    justify-content: center;
+  }
+
+  .text-block {
+    padding-left: 32px;
+    animation: textZiehtNachLinks 1.3s ease-out 2.2s forwards;
+  }
+
+  .text-block h1 {
+    font-size: 52px;
+    padding-bottom: 16px;
+  }
+
+  .text-block p {
+    font-size: 32px;
+  }
+
+  .siegel-wrapper {
+    left: 15%;
+    bottom: -25%;
+
+    animation: siegelEinfliegen 1s ease-out 3.5s forwards;
+  }
+
+  .layer-2 {
+    background-size: auto 100%;
+    width: 120%;
+  }
+
+  @keyframes textZiehtNachLinks {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-85%);
+    }
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 899px) {
+  .hero-section {
+    justify-content: center;
+  }
+
+  .text-block {
+    padding-left: 48px;
+  }
+
+  .text-block h1 {
+    font-size: 48px;
+  }
+
+  .text-block p {
+    font-size: 28px;
+  }
+
+  .layer-2 {
+    background-size: auto 100%;
+    width: 120%;
+  }
+
+  .siegel-wrapper {
+    left: 25%;
+    bottom: -35%;
+  }
+
+  @keyframes textZiehtNachLinks {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-70%);
+    }
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 767px) {
+  .hero-section {
+    height: 533px;
+    justify-content: flex-start;
+  }
+
+  .text-block {
+    max-width: 250px;
+    padding-top: 15px;
+    padding-left: 24px;
+    opacity: 1;
+
+    animation: textAusblendenMobile 0.3s ease-out 3.1s forwards;
+  }
+
+  .text-block h1 {
+    font-size: 60px;
+    padding-bottom: 16px;
+    animation: textEinblendenMobile 0.5s ease-in-out 1s forwards;
+  }
+
+  .text-block p {
+    font-size: 24px;
+
+    opacity: 0;
+
+    animation: textEinblendenMobile 0.5s ease-in-out 1s forwards;
+  }
+
+  .siegel-wrapper {
+    left: 45%;
+    bottom: 40%;
+
+    width: 160px;
+    height: 160px;
+
+    animation: siegelEinblenen 0.5s ease-out 3.4s forwards;
+  }
+
+  .layer-2 {
+    background-image: url("../assets/img/yellow-curtain-moblie.png");
+    background-size:  auto 100%;
+
+    animation:
+      vorhangEinblenden 0.15s ease-in-out 1.4s forwards,
+      vorhangZiehtNachLinks 0.8s ease-out 2.2s forwards,
+      vorhangZiehtNachOben 0.8s ease-out 3.4s forwards;
+  }
+
+  .layer-3 {
+    background-image: url("../assets/img/yellow-curtain-moblie.png");
+    
+    animation: none;
+  }
+
+  @keyframes textEinblendenMobile {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes textAusblendenMobile {
+    0% {
+      opacity: 1;
+    }
+
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes siegelEinblenen {
+    0% {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes vorhangZiehtNachLinks {
+    0% {
+      transform: translateX(0);
+    }
+
+    30% {
+      transform: translateX(-5%);
+    }
+
+    60% {
+      transform: translateX(-5%);
+    }
+
+    100% {
+      transform: translateX(-10%);
+    }
+  }
+
+  @keyframes vorhangZiehtNachOben {
+    0% {
+      transform: translateX(-30%) translateY(0) scale(1);
+    }
+
+    100% {
+      transform: translateX(-31%) translateY(-20%) scale(0.7);
+    }
+  }
+}
+
+@media screen and (max-width: 480px) {
+  
+}
 
 
 
