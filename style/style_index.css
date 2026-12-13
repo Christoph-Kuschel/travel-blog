@@ -458,3 +458,184 @@ details[open]::details-content {
     padding: 16px;
   }
 }
+
+/* Contact form */
+.contact-form{
+    padding: 56px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    padding: 70px 18px;
+}
+}
+
+.contact-form-header{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+    line-height: 110%;
+}
+
+.contact-form-header > p{
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    display: none;
+}
+}
+
+.contact-headline{
+    height: 62px;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Arima';
+    font-size: 3.25rem;
+    font-weight: 700;
+    color: rgba(78, 164, 135, 1);
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    height: 40px; 
+    width: 241px; 
+    font-size: 2rem;
+}
+}
+
+.contact-headline > img{
+    height: 48px;
+    width: 48px;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    height: 40px;
+    width: 40px;
+}
+}
+
+.contact-info-area{
+    display: flex;
+    flex-direction: column;
+}
+
+.input-line-one{
+    margin-top: 64px;
+    height: 95px;
+    width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: rgba(84, 55, 13, 1);
+    line-height: 120%;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    width: 338px;
+    flex-direction: column;
+    justify-content: center;
+}
+}
+
+.input-line-one input[type=text]{
+    padding: 20px;
+    width: 527px;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgba(78, 164, 135, 1);
+    line-height: 120%;
+    border: none;
+    border-bottom: 1px solid rgba(84, 55, 13, 1);
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    width: 338px;
+}
+}
+
+.input-contact-name{
+    display: flex;
+    flex-direction: column;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    margin-top: 20px;
+}
+}
+
+.input-line-one input[type=email]{
+    padding: 20px;
+    width: 527px;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgba(78, 164, 135, 1);
+    line-height: 120%;
+    border: none;
+    border-bottom: 1px solid rgba(84, 55, 13, 1);
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    width: 338px;
+}
+}
+
+.input-contact-email{
+    display: flex;
+    flex-direction: column;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    margin-top: 20px;
+}
+}
+
+.input-line-two{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: rgba(84, 55, 13, 1);
+    line-height: 120%;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    margin-top: 90px;
+    width: 338px;
+}
+}
+
+.input-line-two input[type=text]{
+    padding: 20px;
+    width: 1096px;
+    font-family: 'Palanquin';
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgba(78, 164, 135, 1);
+    line-height: 120%;
+    border: none;
+    border-bottom: 1px solid rgba(84, 55, 13, 1);
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    width: 338px;
+}
+}
+
+.checkbox-acceptance-pp{
+    margin-top: 20px;
+    height: 18px;
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    font-family: 'Palanquin';
+    font-size: 0.94rem;
+    font-weight: 400;
+    color: rgba(84, 55, 13, 1);
+    line-height: 120%;
+}
+
+.send-btn{
+    margin-top: 50px;  
+    padding: 10px 24px;  
+    height: 48px;
+    width: 140px;
+    gap: 10px;
+    font-family: 'Arima';
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: rgba(115, 115, 115, 1);
+    line-height: 120%;
+    letter-spacing: 5%;
+    border-radius: 40px;
+    border: 1px solid rgba(48, 48, 48, 0.5);
+}
