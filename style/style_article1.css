@@ -4,10 +4,6 @@
     line-height: 120%;
 }
 
-body{
-    height: 100vh;
-}
-
 .hero{
     margin: auto;
     padding: 88px 120px;
@@ -514,6 +510,10 @@ h4{
 @media screen and (min-width: 769px) and (max-width: 1300px) {
     padding-top: 40px;
 }
+@media screen and (min-width: 1301px) {
+    max-width: 1440px;
+    margin: 0 auto;
+}
 }
 
 .text-list{
@@ -539,6 +539,10 @@ h4{
     padding: 70px 8px;
     color: rgba(84, 55, 13, 1);
 }
+@media screen and (min-width: 1301px) {
+    max-width: 1440px;
+    margin: 0 auto;
+}
 }
 
 .text-list > p{
@@ -550,9 +554,14 @@ h4{
     line-height: 120%;
 }
 
+.text-list > ol li span{
+    font-weight: 700;
+}
+
 .pro-tipps-area{
     height: 260px;
     width: 1130px;
+    margin: 0 auto;
     padding: 88px 80px;
 @media screen and (min-width: 375px) and (max-width: 500px) {
     height: 309px;
@@ -646,6 +655,11 @@ h4{
     line-height: 120%;
 }
 
+.pro-tipps-box > ol li span{
+    font-weight: 700;
+    color: rgba(78, 164, 135, 1);
+}
+
 .text-two{
     margin-top: 80px;
     padding: 128px 0px;
@@ -673,6 +687,10 @@ h4{
     margin-top: 60px;
     padding: 40px 16px;
     color: rgba(84, 55, 13, 1);
+}
+@media screen and (min-width: 1301px) {
+    max-width: 1440px;
+    margin: 0 auto;
 }
 }
 
