@@ -11,9 +11,6 @@ header{
     display: flex;
     align-items: center;
     gap: 102px;
-@media screen and (min-width: 1440px) {
-    padding: 32px max(calc(50% - 720px), 0px);
-}
 }
 
 .header-menue > img{
@@ -171,6 +168,16 @@ footer {
 
 
 /*RESPONSIVE: Header und Footer*/
+
+@media screen and (min-width: 1440px) {
+    .header-menue {
+       padding: 32px max(calc(50% - 720px), 150px); 
+    }
+
+    .footer-section {
+        padding: 60px max(calc(50% - 720px), 120px);
+    }
+}
 
 /* TABLET: bis 1260px  */
 
