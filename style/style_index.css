@@ -461,16 +461,23 @@ details[open]::details-content {
 
 /* Contact form */
 .contact-form{
-    padding: 56px 50px;
+    padding: 120px 50px;
     display: flex;
     flex-direction: column;
     align-items: center;
 @media screen and (min-width: 335px) and (max-width: 500px) {
     padding: 70px 18px;
 }
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    padding: 70px 18px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    padding: 120px 18px;
+}
 }
 
 .contact-form-header{
+    padding-bottom: 56px;
     display: flex;
     flex-direction: column;
     font-family: 'Palanquin';
@@ -478,10 +485,18 @@ details[open]::details-content {
     font-weight: 500;
     text-align: center;
     line-height: 110%;
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    font-size: 1.25rem; 
+}
 }
 
+
 .contact-form-header > p{
+    padding-top: 24px;
 @media screen and (min-width: 335px) and (max-width: 500px) {
+    display: none;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
     display: none;
 }
 }
@@ -501,6 +516,15 @@ details[open]::details-content {
     width: 241px; 
     font-size: 2rem;
 }
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    height: 40px; 
+    width: 241px; 
+    font-size: 2rem;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    height: 40px; 
+    font-size: 3rem;
+}
 }
 
 .contact-headline > img{
@@ -510,15 +534,31 @@ details[open]::details-content {
     height: 40px;
     width: 40px;
 }
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    height: 40px;
+    width: 40px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    height: 40px;
+    width: 40px;
+}
 }
 
 .contact-info-area{
     display: flex;
     flex-direction: column;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    padding-top: 32px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    padding-top: 32px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    padding-top: 32px;
+}
 }
 
 .input-line-one{
-    margin-top: 64px;
     height: 95px;
     width: 1100px;
     display: flex;
@@ -533,10 +573,20 @@ details[open]::details-content {
     flex-direction: column;
     justify-content: center;
 }
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    width: 400px;
+    flex-direction: column;
+    justify-content: center;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 700px;
+    flex-direction: column;
+    justify-content: center;
+}
 }
 
 .input-line-one input[type=text]{
-    padding: 20px;
+    padding: 20px 20px 5px 10px;
     width: 527px;
     font-family: 'Palanquin';
     font-size: 1.5rem;
@@ -545,21 +595,26 @@ details[open]::details-content {
     line-height: 120%;
     border: none;
     border-bottom: 1px solid rgba(84, 55, 13, 1);
+    outline: none;
 @media screen and (min-width: 335px) and (max-width: 500px) {
     width: 338px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    width: 400px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 700px;
 }
 }
 
 .input-contact-name{
     display: flex;
     flex-direction: column;
-@media screen and (min-width: 335px) and (max-width: 500px) {
-    margin-top: 20px;
-}
+    justify-content: space-between;
 }
 
 .input-line-one input[type=email]{
-    padding: 20px;
+    padding: 20px 20px 5px 10px;
     width: 527px;
     font-family: 'Palanquin';
     font-size: 1.5rem;
@@ -568,23 +623,40 @@ details[open]::details-content {
     line-height: 120%;
     border: none;
     border-bottom: 1px solid rgba(84, 55, 13, 1);
+    outline: none;
 @media screen and (min-width: 335px) and (max-width: 500px) {
     width: 338px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    width: 400px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 700px;
 }
 }
 
 .input-contact-email{
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 @media screen and (min-width: 335px) and (max-width: 500px) {
+    margin-top: 20px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    margin-top: 20px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
     margin-top: 20px;
 }
 }
 
 .input-line-two{
-    margin-top: 20px;
+    margin-top: 64px;
+    height: 95px;
+    width: 1100px;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     font-family: 'Palanquin';
     font-size: 1.5rem;
     font-weight: 500;
@@ -594,10 +666,16 @@ details[open]::details-content {
     margin-top: 90px;
     width: 338px;
 }
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    width: 400px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 700px;
+}
 }
 
 .input-line-two input[type=text]{
-    padding: 20px;
+    padding: 20px 20px 5px 10px;
     width: 1096px;
     font-family: 'Palanquin';
     font-size: 1.5rem;
@@ -606,14 +684,22 @@ details[open]::details-content {
     line-height: 120%;
     border: none;
     border-bottom: 1px solid rgba(84, 55, 13, 1);
+    outline: none;
 @media screen and (min-width: 335px) and (max-width: 500px) {
     width: 338px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    width: 400px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    width: 700px;
 }
 }
 
 .checkbox-acceptance-pp{
     margin-top: 20px;
     height: 18px;
+    width: 540px;
     gap: 8px;
     display: flex;
     justify-content: center;
@@ -622,10 +708,32 @@ details[open]::details-content {
     font-weight: 400;
     color: rgba(84, 55, 13, 1);
     line-height: 120%;
+@media screen and (min-width: 335px) and (max-width: 500px) {
+    margin-top: 25px;
+    width: 338px;
+}
+@media screen and (min-width: 501px) and (max-width: 768px) {
+    margin-top: 25px;
+    width: 400px;
+}
+@media screen and (min-width: 769px) and (max-width: 1300px) {
+    margin-top: 25px;
+    width: 700px;
+}
+}
+
+.contact-form:has(.agree-checkbox:checked) .send-btn{
+    opacity: 1;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.checkbox-acceptance-pp label > span{
+    color: rgba(78, 164, 135, 1);
 }
 
 .send-btn{
-    margin-top: 50px;  
+    margin-top: 65px;  
     padding: 10px 24px;  
     height: 48px;
     width: 140px;
@@ -638,4 +746,7 @@ details[open]::details-content {
     letter-spacing: 5%;
     border-radius: 40px;
     border: 1px solid rgba(48, 48, 48, 0.5);
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: not-allowed;
 }
