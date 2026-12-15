@@ -46,7 +46,7 @@ header{
 .nav-header > a::after{
     content: '';
     position: absolute;
-    top: 100%;
+    top: calc(100% - 10px);
     left: -4px;
     width: 0;
     background-repeat: no-repeat;

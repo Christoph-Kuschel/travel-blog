@@ -1297,10 +1297,22 @@ details[open]::details-content {
   opacity: 1;
   pointer-events: auto;
   cursor: pointer;
+  background-color: rgba(78, 164, 135, 1);
+  color: rgba(241, 201, 83, 1);
+  border: unset;
+}
+
+.contact-form:has(.agree-checkbox:checked) .send-btn:hover {
+  box-shadow: 0px 4px 4px 0px rgba(78, 164, 135, 0.3);
 }
 
 .checkbox-acceptance-pp label>span {
   color: rgba(78, 164, 135, 1);
+}
+
+.checkbox-acceptance-pp label>span:hover {
+  font-family: Palanquin Dark;
+  font-weight: 400;
 }
 
 .send-btn {
