@@ -1001,7 +1001,7 @@ details[open]::details-content {
   flex-direction: column;
   align-items: center;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 500px) {
     padding: 70px 18px;
   }
 
@@ -1033,7 +1033,7 @@ details[open]::details-content {
 .contact-form-header>p {
   padding-top: 24px;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 500px) {
     display: none;
   }
 
@@ -1053,7 +1053,7 @@ details[open]::details-content {
   font-weight: 700;
   color: rgba(78, 164, 135, 1);
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 500px) {
     height: 40px;
     width: 241px;
     font-size: 2rem;
@@ -1075,7 +1075,7 @@ details[open]::details-content {
   height: 48px;
   width: 48px;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 500px) {
     height: 40px;
     width: 40px;
   }
@@ -1095,7 +1095,7 @@ details[open]::details-content {
   display: flex;
   flex-direction: column;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 500px) {
     padding-top: 32px;
   }
 
@@ -1119,7 +1119,13 @@ details[open]::details-content {
   color: rgba(84, 55, 13, 1);
   line-height: 120%;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    width: 280px;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     width: 338px;
     flex-direction: column;
     justify-content: center;
@@ -1150,7 +1156,11 @@ details[open]::details-content {
   border-bottom: 1px solid rgba(84, 55, 13, 1);
   outline: none;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    width: 280px;
+  }
+
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     width: 338px;
   }
 
@@ -1181,7 +1191,11 @@ details[open]::details-content {
   border-bottom: 1px solid rgba(84, 55, 13, 1);
   outline: none;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    width: 280px;
+  }
+  
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     width: 338px;
   }
 
@@ -1199,7 +1213,11 @@ details[open]::details-content {
   flex-direction: column;
   justify-content: space-between;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    margin-top: 20px;
+  }
+
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     margin-top: 20px;
   }
 
@@ -1225,7 +1243,12 @@ details[open]::details-content {
   color: rgba(84, 55, 13, 1);
   line-height: 120%;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    margin-top: 90px;
+    width: 280px;
+  }
+  
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     margin-top: 90px;
     width: 338px;
   }
@@ -1251,7 +1274,11 @@ details[open]::details-content {
   border-bottom: 1px solid rgba(84, 55, 13, 1);
   outline: none;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    width: 280px;
+  }
+
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     width: 338px;
   }
 
@@ -1277,7 +1304,12 @@ details[open]::details-content {
   color: rgba(84, 55, 13, 1);
   line-height: 120%;
 
-  @media screen and (min-width: 335px) and (max-width: 500px) {
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    margin-top: 25px;
+    width: 280px;
+  }
+
+  @media screen and (min-width: 375px) and (max-width: 500px) {
     margin-top: 25px;
     width: 338px;
   }
@@ -1293,28 +1325,79 @@ details[open]::details-content {
   }
 }
 
-.contact-form:has(.agree-checkbox:checked) .send-btn {
-  opacity: 1;
-  pointer-events: auto;
+.checkbox-acceptance-pp {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* Checkbox status default */
+.checkbox-acceptance-pp .agree-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  flex-shrink: 0; /* Verhindert, dass die Box bei langem Text gequetscht wird */
+  width: 18px;
+  height: 18px;
+  margin-top: 2px; /* Optische Anpassung an die erste Textzeile */
+  border: 1px solid rgba(84, 55, 13, 1);
+  border-radius: 4px;
+  background-color: #ffffff;
   cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Checkbox status hover */
+.checkbox-acceptance-pp .agree-checkbox:hover,
+.checkbox-acceptance-pp:hover .agree-checkbox {
+  background-color: rgba(241, 201, 83, 1);
+  border-color: rgba(241, 201, 83, 1);
+}
+
+/* Checkbox status checked */
+.checkbox-acceptance-pp .agree-checkbox:checked {
   background-color: rgba(78, 164, 135, 1);
-  color: rgba(241, 201, 83, 1);
-  border: unset;
+  border-color: rgba(78, 164, 135, 1);
 }
 
-.contact-form:has(.agree-checkbox:checked) .send-btn:hover {
-  box-shadow: 0px 4px 4px 0px rgba(78, 164, 135, 0.3);
+/* Checkmark in status checked */
+.checkbox-acceptance-pp .agree-checkbox:checked::before {
+  content: "";
+  width: 5px;
+  height: 10px;
+  border: solid rgba(241, 201, 83, 1); 
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
 }
 
-.checkbox-acceptance-pp label>span {
+/* Cursor for the label */
+.checkbox-acceptance-pp label {
+  cursor: pointer;
+  user-select: none;
+}
+
+.privacy-policy {
   color: rgba(78, 164, 135, 1);
 }
 
-.checkbox-acceptance-pp label>span:hover {
+.privacy-policy:hover {
   font-family: Palanquin Dark;
   font-weight: 400;
 }
 
+/* Status error-message default */
+.error-message{
+  color: rgba(185, 16, 47, 1);
+}
+
+/* error-message disappear if checkbox is in status checked */
+.contact-form:has(.agree-checkbox:checked) .error-message{
+  display: none;
+}
+
+/* Send button status inactive */
 .send-btn {
   margin-top: 65px;
   padding: 10px 24px;
@@ -1324,12 +1407,34 @@ details[open]::details-content {
   font-family: 'Arima';
   font-size: 1.5rem;
   font-weight: 700;
-  color: rgba(115, 115, 115, 1);
+  color: rgba(48, 48, 48, 0.5);
   line-height: 120%;
   letter-spacing: 5%;
   border-radius: 40px;
   border: 1px solid rgba(48, 48, 48, 0.5);
-  opacity: 0.5;
-  pointer-events: none;
-  cursor: not-allowed;
+
+  @media screen and (min-width: 320px) and (max-width: 374px) {
+    margin-top: 85px;
+  }
+
+  @media screen and (min-width: 375px) and (max-width: 500px) {
+    margin-top: 85px;
+  }
+
+  @media screen and (min-width: 501px) and (max-width: 768px) {
+    margin-top: 85px;
+  }
+}
+
+/* Send button status active (if checkbox is in status checked) */
+.contact-form:has(.agree-checkbox:checked) .send-btn {
+  background-color: rgba(78, 164, 135, 1);
+  color: rgba(241, 201, 83, 1);
+  border: unset;
+}
+
+/* Send button status hover (if checkbox is in status checked) */
+.contact-form:has(.agree-checkbox:checked) .send-btn:hover {
+  box-shadow: 0px 4px 4px 0px rgba(78, 164, 135, 0.3);
+  text-shadow: -2px 2px 4px 0px rgba(0, 0, 0, 0.25);
 }
