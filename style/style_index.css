@@ -15,14 +15,9 @@ main {
 /* HERO */
 .hero-section {
   width: 100%;
-  /* max-width: 1440px; */
-  height: 515px;
+  height: 541px; 
 
   position: relative;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
 
   overflow: hidden;
 }
@@ -35,7 +30,7 @@ main {
   left: 0;
 
   width: 100%;
-  height: 99%;
+  height: 515px;
 
   background-image: url(../assets/img/ballons.png);
   background-size: cover;
@@ -44,69 +39,71 @@ main {
   background-color: rgba(241, 201, 83, 1);
 
   z-index: 0;
-
-  animation: hintergrundNachOben 1.3s ease-in 3.5s forwards;
 }
 
-.hero-content {
-  position: relative;
-  z-index: 5;
-}
 
 .svg-layer {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
-  height: 100%;
+  height: 515px;
   background-repeat: no-repeat;
+  background-position: left top;
+  transform-origin: left top;
 }
+
 
 .layer-1 {
   background-image: url(../assets/img/yellow-curtain-big.svg);
   background-size: cover;
-  background-position: center;
 
   z-index: 5;
 
-  animation:
-    /* vorhangZiehtNachLinks 0.15s ease-in-out 1.8s forwards, */
-    vorhangAusblenden 0.9s ease-in-out 2.2s forwards;
+  animation: vorhangAusblenden 0.2s ease-in-out 1s forwards;
 }
+
 
 .layer-2 {
   background-image: url(../assets/img/yellow-curtain-middle.svg);
-  background-size: 100% 100%;
-  background-position: center;
+  background-size: 942px 515px;
 
   z-index: 4;
   opacity: 0;
 
   animation:
-    vorhangEinblenden 0.15s ease-in-out 2s forwards,
-    vorhangAusblenden 1s ease-in-out 3.5s forwards,
-    vorhangZiehtNachLinks 2.3s ease-in-out 2.2s forwards;
+    vorhangEinblenden 0.01s linear 1s forwards,
+    vorhangZiehtNachLinks 0.8s ease-out 1s forwards,
+    vorhangAusblenden 0.3s ease-in-out 2.3s forwards;
 }
 
+
 .layer-3 {
+  height: 541px;
+
   background-image: url(../assets/img/yellow-curtain-small.svg);
-  background-size: 100% 100%;
-  background-position: center;
+  background-size: 647px 541px;
 
   z-index: 3;
   opacity: 0;
 
   animation:
-    vorhangEinblenden 0.9s ease-in-out 3.1s forwards,
-    vorhangZiehtNachLinks 2.3s ease-in-out 2.2s forwards;
+    vorhangEinblenden 0.1s ease-in-out 2.2s forwards,
+    welleZiehtNachLinks 0.8s ease-out 2.2s forwards;
 }
 
+
 .text-block {
-  max-width: 345px;
+  position: absolute;
+  top: 143px;
+  left: 50%;
+  z-index: 5;
 
-  opacity: 1;
+  width: 345px;
 
-  animation: textZiehtNachLinks 1.3s ease-out 2.2s forwards;
+  transform: translateX(-50%);
+
+  animation: textZiehtNachLinks 2.4s ease-out 1s forwards;
 }
 
 .text-block h1 {
@@ -114,12 +111,13 @@ main {
   font-size: 60px;
   font-weight: 700;
   color: rgba(84, 55, 13, 1);
+  line-height: 120%;
 
   padding-bottom: 32px;
 
   opacity: 0;
 
-  animation: ueberschriftKommtVonUnten 0.6s ease-in-out 0.2s forwards;
+  animation: textEinblenden 0.4s ease-out 0.6s forwards;
 }
 
 .text-block p {
@@ -131,65 +129,57 @@ main {
 
   opacity: 0;
 
-  animation: textEinblenden 0.8s ease-out 1.4s forwards;
+  animation: textEinblenden 0.4s ease-out 0.6s forwards;
 }
+
 
 .siegel-wrapper {
   position: absolute;
-  left: -30%;
-  bottom: -30%;
+  left: 444px;
+  top: 284px;
   z-index: 6;
   opacity: 0;
 
   width: 160px;
   height: 160px;
 
-  animation: siegelEinfliegen 1s ease-out 3.5s forwards;
+  animation: siegelEinfliegen 0.8s ease-out 2.2s forwards;
 }
 
 .siegel-bg,
 .siegel-flag,
 .siegel-text {
   position: absolute;
-  top: -30px;
-  left: 0;
-
-  width: 100%;
-  height: 100%;
-
   display: block;
 }
 
 .siegel-bg {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
   z-index: 1;
 }
 
 .siegel-flag {
-  z-index: 2;
+  top: 34.375%;
+  left: 34.375%;
+  width: 31.25%;
+  height: 31.25%;
 
-  transform: scale(0.32);
-  transform-origin: center;
+  z-index: 2;
 }
 
 .siegel-text {
+  top: 8.75%;
+  left: 8.75%;
+  width: 82.5%;
+  height: 82.5%;
+
   z-index: 3;
 
-  transform: scale(0.8);
-  transform-origin: center;
-
-  animation: siegelDrehen 25s linear infinite;
-}
-
-@keyframes ueberschriftKommtVonUnten {
-  0% {
-    opacity: 0;
-    transform: translateY(40px);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  animation: siegelDrehen 12s ease-in 3.4s infinite;
 }
 
 @keyframes textEinblenden {
@@ -202,31 +192,52 @@ main {
   }
 }
 
-@keyframes vorhangZiehtNachLinks {
+@keyframes textZiehtNachLinks {
   0% {
-    transform: translateX(0);
+    left: 50%;
+    transform: translateX(-50%);
   }
 
   30% {
-    transform: translateX(-20%);
+    left: 123px;
+    transform: translateX(0);
   }
 
-  60% {
-    transform: translateX(-20%);
+  50% {
+    left: 123px;
+    transform: translateX(0);
   }
 
-  100% {
-    transform: translateX(-25%);
-  }
-}
-
-@keyframes textZiehtNachLinks {
-  0% {
+  80% {
+    left: 104px;
     transform: translateX(0);
   }
 
   100% {
-    transform: translateX(-135%);
+    left: 104px;
+    transform: translateX(0);
+  }
+}
+
+
+@keyframes vorhangZiehtNachLinks {
+  0% {
+    transform: scale(2.03, 1);
+  }
+
+  100% {
+    transform: scale(1, 1);
+  }
+}
+
+
+@keyframes welleZiehtNachLinks {
+  0% {
+    transform: scale(1.456, 0.952);
+  }
+
+  100% {
+    transform: scale(1, 1);
   }
 }
 
@@ -245,36 +256,36 @@ main {
 @keyframes siegelEinfliegen {
   0% {
     opacity: 0;
-    transform: translateY(100px) scale(0.3);
   }
 
   100% {
     opacity: 1;
-    transform: translateY(0) scale(1);
   }
 }
+
 
 @keyframes siegelDrehen {
-  from {
-    transform: scale(0.8) rotate(0deg);
-  }
-
-  to {
-    transform: scale(0.8) rotate(360deg);
-  }
-}
-
-@keyframes hintergrundNachOben {
   0% {
-    transform: translateY(0);
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(90deg);
+  }
+
+  50% {
+    transform: rotate(180deg);
+  }
+
+  75% {
+    transform: rotate(270deg);
   }
 
   100% {
-    transform: translateY(-20px);
+    transform: rotate(360deg);
   }
 }
 
-/* Responsiv */
 
 @media screen and (min-width: 1440px) {
   .hero-test {
@@ -282,277 +293,153 @@ main {
   }
 }
 
-@media screen and (min-width: 1300px) and (max-width: 1399px) {
-  .text-block {
-    padding-left: 28px;
-  }
-
-  .siegel-wrapper {
-    left: -30%;
-    bottom: -35%;
-  }
-}
-
-@media screen and (min-width: 1024px) and (max-width: 1299px) {
-  .text-block {
-    padding-left: 16px;
-  }
-
-  .text-block h1 {
-    font-size: 52px;
-    padding-bottom: 16px;
-  }
-
-  .text-block p {
-    font-size: 28px;
-  }
-
-  .siegel-wrapper {
-    left: 15%;
-    bottom: -35%;
-  }
-
-  @keyframes vorhangZiehtNachLinks {
-    0% {
-      transform: translateX(0);
-    }
-
-    30% {
-      transform: translateX(-20%);
-    }
-
-    60% {
-      transform: translateX(-20%);
-    }
-
-    100% {
-      transform: translateX(-22%);
-    }
-  }
-
-  @keyframes textZiehtNachLinks {
-    0% {
-      transform: translateX(0);
-    }
-
-    100% {
-      transform: translateX(-95%);
-    }
-  }
-}
-
-@media screen and (min-width: 900px) and (max-width: 1023px) {
+@media screen and (min-width: 768px) and (max-width: 1023px) {
   .hero-section {
-    justify-content: center;
+    height: 441px;
   }
 
-  .text-block {
-    padding-left: 32px;
-    animation: textZiehtNachLinks 1.3s ease-out 2.2s forwards;
-  }
-
-  .text-block h1 {
-    font-size: 52px;
-    padding-bottom: 16px;
-  }
-
-  .text-block p {
-    font-size: 32px;
-  }
-
-  .siegel-wrapper {
-    left: 15%;
-    bottom: -25%;
-
-    animation: siegelEinfliegen 1s ease-out 3.5s forwards;
+  .hero-section::before,
+  .svg-layer {
+    height: 420px;
   }
 
   .layer-2 {
-    background-size: auto 100%;
-    width: 120%;
+    background-size: 768px 420px;
   }
 
-  @keyframes textZiehtNachLinks {
-    0% {
-      transform: translateX(0);
-    }
-
-    100% {
-      transform: translateX(-85%);
-    }
-  }
-}
-
-@media screen and (min-width: 768px) and (max-width: 899px) {
-  .hero-section {
-    justify-content: center;
+  .layer-3 {
+    height: 441px;
+    background-size: 528px 441px;
   }
 
   .text-block {
-    padding-left: 48px;
+    top: 117px;
+    width: 290px;
   }
 
   .text-block h1 {
     font-size: 48px;
+    padding-bottom: 26px;
   }
 
   .text-block p {
-    font-size: 28px;
-  }
-
-  .layer-2 {
-    background-size: auto 100%;
-    width: 120%;
+    font-size: 22px;
   }
 
   .siegel-wrapper {
-    left: 25%;
-    bottom: -35%;
+    left: 362px;
+    top: 232px;
+
+    width: 130px;
+    height: 130px;
   }
 
   @keyframes textZiehtNachLinks {
     0% {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    30% {
+      left: 100px;
+      transform: translateX(0);
+    }
+
+    50% {
+      left: 100px;
+      transform: translateX(0);
+    }
+
+    80% {
+      left: 85px;
       transform: translateX(0);
     }
 
     100% {
-      transform: translateX(-70%);
+      left: 85px;
+      transform: translateX(0);
     }
   }
 }
 
-@media screen and (min-width: 320px) and (max-width: 767px) {
+@media screen and (max-width: 767px) {
   .hero-section {
-    height: 533px;
-    justify-content: flex-start;
+    height: 515px;
   }
 
   .hero-section::before {
-    background-position: 60% center;
+    background-image: url(../assets/img/ballon-mobile.png);
+    background-position: left top;
   }
 
+  .layer-1 {
+    animation: vorhangAusblenden 0.2s ease-in-out 2.2s forwards;
+  }
+
+ 
+  .layer-2 {
+    background-image: url("../assets/img/yellow-curtain-moblie.png");
+    background-size: 375px 482px;
+
+    animation:
+      vorhangEinblenden 0.01s linear 2.2s forwards,
+      vorhangZiehtNachLinksMobile 0.8s ease-out 2.2s forwards,
+      vorhangZiehtNachOben 1s ease-out 3.4s forwards;
+  }
+
+  .layer-3 {
+    display: none;
+  }
+
+  
   .text-block {
-    max-width: 250px;
-    padding-top: 15px;
-    padding-left: 24px;
-    opacity: 1;
-
-    animation: textAusblendenMobile 0.3s ease-out 3.1s forwards;
-  }
-
-  .text-block h1 {
-    font-size: 40px;
-    padding-bottom: 16px;
-    animation: textEinblendenMobile 0.5s ease-in-out 1s forwards;
-  }
-
-  .text-block p {
-    font-size: 20px;
-
-    opacity: 0;
-
-    animation: textEinblendenMobile 0.5s ease-in-out 1s forwards;
+    display: none;
   }
 
   .siegel-wrapper {
-    left: 45%;
-    bottom: 40%;
+    left: 71px;
+    top: 121px;
 
     width: 160px;
     height: 160px;
 
-    animation: siegelEinblenen 0.5s ease-out 3.4s forwards;
+    animation: siegelEinfliegen 1s ease-out 3.4s forwards;
   }
 
-  .layer-2 {
-    background-image: url("../assets/img/yellow-curtain-moblie.png");
-
-    animation:
-      vorhangEinblenden 0.15s ease-in-out 1.4s forwards,
-      vorhangZiehtNachLinksMobile 0.8s ease-out 2.2s forwards,
-      vorhangZiehtNachOben 0.8s ease-out 3.4s forwards;
-  }
-
-  .layer-3 {
-    background-image: url("../assets/img/yellow-curtain-moblie.png");
-
-    animation: none;
-  }
-
-  @keyframes textEinblendenMobile {
-    0% {
-      opacity: 0;
-    }
-
-    100% {
-      opacity: 1;
-    }
-  }
-
-  @keyframes textAusblendenMobile {
-    0% {
-      opacity: 1;
-    }
-
-    100% {
-      opacity: 0;
-    }
-  }
-
-  @keyframes siegelEinblenen {
-    0% {
-      opacity: 0;
-      transform: scale(0.5);
-    }
-
-    100% {
-      opacity: 1;
-      transform: scale(1);
-    }
+  .siegel-text {
+    animation: siegelDrehen 12s ease-in 4.9s infinite;
   }
 
   @keyframes vorhangZiehtNachLinksMobile {
     0% {
-      transform: translateX(0);
+      transform: scale(1.7, 1.2);
     }
 
     100% {
-      transform: translateX(-9%);
+      transform: scale(1, 1);
     }
   }
 
   @keyframes vorhangZiehtNachOben {
     0% {
-      transform: translateX(-30%) translateY(0) scale(1);
+      transform: scale(1, 1);
     }
 
     100% {
-      transform: translateX(-31%) translateY(-20%) scale(0.7);
+      transform: scale(0.5, 0.6);
     }
   }
 }
 
-@media screen and (max-width: 480px) {
-  .text-block {
-    max-width: 200px;
-    padding-left: 16px;
-  }
-
-  .siegel-wrapper {
-    left: 30%;
-    bottom: 40%;
-
-    width: 160px;
-    height: 160px;
-
-    animation: siegelEinblenen 0.5s ease-out 3.4s forwards;
+@media screen and (min-width: 480px) and (max-width: 767px) {
+  .hero-section::before {
+    background-image: url(../assets/img/ballons.png);
+    background-position: 60% center;
   }
 }
 
 
 
-
-/* Highlights-Überschrift */
 .highlights-head {
   display: flex;
   flex-direction: column;
@@ -562,7 +449,7 @@ main {
   margin: 0 auto 88px;
 }
 
-/* Icon und Highlights nebeneinander */
+
 .highlights-title {
   display: flex;
   align-items: center;
