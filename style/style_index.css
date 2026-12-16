@@ -99,7 +99,7 @@ main {
   left: 50%;
   z-index: 5;
 
-  width: 345px;
+  width: 330px;
 
   transform: translateX(-50%);
 
@@ -314,7 +314,7 @@ main {
 
   .text-block {
     top: 117px;
-    width: 290px;
+    width: 270px;
   }
 
   .text-block h1 {
@@ -393,7 +393,26 @@ main {
 
   
   .text-block {
-    display: none;
+    left: 18px;
+    top: 145px;
+    width: 260px;
+
+    transform: translateX(0);
+
+    animation: textAusblendenMobile 0.5s ease-out 3.4s forwards;
+  }
+
+  .text-block h1 {
+    font-size: 40px;
+    padding-bottom: 17px;
+
+    animation: textEinblenden 1.2s ease-out 1s forwards;
+  }
+
+  .text-block p {
+    font-size: 20px;
+
+    animation: textEinblenden 1.2s ease-out 1s forwards;
   }
 
   .siegel-wrapper {
@@ -403,16 +422,26 @@ main {
     width: 160px;
     height: 160px;
 
-    animation: siegelEinfliegen 1s ease-out 3.4s forwards;
+    animation: siegelEinfliegen 1s ease-out 3.9s forwards;
   }
 
   .siegel-text {
     animation: siegelDrehen 12s ease-in 4.9s infinite;
   }
 
+  @keyframes textAusblendenMobile {
+    0% {
+      opacity: 1;
+    }
+
+    100% {
+      opacity: 0;
+    }
+  }
+
   @keyframes vorhangZiehtNachLinksMobile {
     0% {
-      transform: scale(1.7, 1.2);
+      transform: scale(1.787, 1.2);
     }
 
     100% {
@@ -426,15 +455,16 @@ main {
     }
 
     100% {
-      transform: scale(0.5, 0.6);
+      transform: scale(0.592, 0.62);
     }
   }
 }
 
-@media screen and (min-width: 480px) and (max-width: 767px) {
+@media screen and (min-width: 376px) and (max-width: 767px) {
   .hero-section::before {
     background-image: url(../assets/img/ballons.png);
-    background-position: 60% center;
+    background-size: auto 100%;
+    background-position: 60% top;
   }
 }
 
