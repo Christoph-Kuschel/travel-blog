@@ -179,7 +179,7 @@ main {
 
   z-index: 3;
 
-  animation: siegelDrehen 12s ease-in 3.4s infinite;
+  animation: siegelDrehen 12s linear 3.4s infinite;
 }
 
 @keyframes textEinblenden {
@@ -426,7 +426,7 @@ main {
   }
 
   .siegel-text {
-    animation: siegelDrehen 12s ease-in 4.9s infinite;
+    animation: siegelDrehen 12s linear 4.9s infinite;
   }
 
   @keyframes textAusblendenMobile {
