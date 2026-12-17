@@ -60,7 +60,7 @@ main {
 
   z-index: 5;
 
-  animation: vorhangAusblenden 0.2s ease-in-out 1s forwards;
+  animation: curtainFadeOut 0.2s ease-in-out 1s forwards;
 }
 
 
@@ -72,9 +72,9 @@ main {
   opacity: 0;
 
   animation:
-    vorhangEinblenden 0.01s linear 1s forwards,
-    vorhangZiehtNachLinks 0.8s ease-out 1s forwards,
-    vorhangAusblenden 0.3s ease-in-out 2.3s forwards;
+    curtainFadeIn 0.01s linear 1s forwards,
+    curtainSlideLeft 0.8s ease-out 1s forwards,
+    curtainFadeOut 0.3s ease-in-out 2.3s forwards;
 }
 
 
@@ -88,8 +88,8 @@ main {
   opacity: 0;
 
   animation:
-    vorhangEinblenden 0.1s ease-in-out 2.2s forwards,
-    welleZiehtNachLinks 0.8s ease-out 2.2s forwards;
+    curtainFadeIn 0.1s ease-in-out 2.2s forwards,
+    waveSlideLeft 0.8s ease-out 2.2s forwards;
 }
 
 
@@ -103,7 +103,7 @@ main {
 
   transform: translateX(-50%);
 
-  animation: textZiehtNachLinks 2.4s ease-out 1s forwards;
+  animation: textSlideLeft 2.4s ease-out 1s forwards;
 }
 
 .text-block h1 {
@@ -117,7 +117,7 @@ main {
 
   opacity: 0;
 
-  animation: textEinblenden 0.4s ease-out 0.6s forwards;
+  animation: textFadeIn 0.4s ease-out 0.6s forwards;
 }
 
 .text-block p {
@@ -129,7 +129,7 @@ main {
 
   opacity: 0;
 
-  animation: textEinblenden 0.4s ease-out 0.6s forwards;
+  animation: textFadeIn 0.4s ease-out 0.6s forwards;
 }
 
 
@@ -143,7 +143,7 @@ main {
   width: 160px;
   height: 160px;
 
-  animation: siegelEinfliegen 0.8s ease-out 2.2s forwards;
+  animation: badgeFadeIn 0.8s ease-out 2.2s forwards;
 }
 
 .siegel-bg,
@@ -179,10 +179,10 @@ main {
 
   z-index: 3;
 
-  animation: siegelDrehen 12s linear 3.4s infinite;
+  animation: badgeRotate 12s linear 3.4s infinite;
 }
 
-@keyframes textEinblenden {
+@keyframes textFadeIn {
   0% {
     opacity: 0;
   }
@@ -192,7 +192,7 @@ main {
   }
 }
 
-@keyframes textZiehtNachLinks {
+@keyframes textSlideLeft {
   0% {
     left: 50%;
     transform: translateX(-50%);
@@ -220,7 +220,7 @@ main {
 }
 
 
-@keyframes vorhangZiehtNachLinks {
+@keyframes curtainSlideLeft {
   0% {
     transform: scale(2.03, 1);
   }
@@ -231,7 +231,7 @@ main {
 }
 
 
-@keyframes welleZiehtNachLinks {
+@keyframes waveSlideLeft {
   0% {
     transform: scale(1.456, 0.952);
   }
@@ -241,19 +241,19 @@ main {
   }
 }
 
-@keyframes vorhangAusblenden {
+@keyframes curtainFadeOut {
   to {
     opacity: 0;
   }
 }
 
-@keyframes vorhangEinblenden {
+@keyframes curtainFadeIn {
   to {
     opacity: 1;
   }
 }
 
-@keyframes siegelEinfliegen {
+@keyframes badgeFadeIn {
   0% {
     opacity: 0;
   }
@@ -264,7 +264,7 @@ main {
 }
 
 
-@keyframes siegelDrehen {
+@keyframes badgeRotate {
   0% {
     transform: rotate(0deg);
   }
@@ -334,7 +334,7 @@ main {
     height: 130px;
   }
 
-  @keyframes textZiehtNachLinks {
+  @keyframes textSlideLeft {
     0% {
       left: 50%;
       transform: translateX(-50%);
@@ -373,7 +373,7 @@ main {
   }
 
   .layer-1 {
-    animation: vorhangAusblenden 0.2s ease-in-out 2.2s forwards;
+    animation: curtainFadeOut 0.2s ease-in-out 2.2s forwards;
   }
 
  
@@ -382,9 +382,9 @@ main {
     background-size: 375px 482px;
 
     animation:
-      vorhangEinblenden 0.01s linear 2.2s forwards,
-      vorhangZiehtNachLinksMobile 0.8s ease-out 2.2s forwards,
-      vorhangZiehtNachOben 1s ease-out 3.4s forwards;
+      curtainFadeIn 0.01s linear 2.2s forwards,
+      curtainSlideLeftMobile 0.8s ease-out 2.2s forwards,
+      curtainSlideUp 1s ease-out 3.4s forwards;
   }
 
   .layer-3 {
@@ -399,20 +399,20 @@ main {
 
     transform: translateX(0);
 
-    animation: textAusblendenMobile 0.5s ease-out 3.4s forwards;
+    animation: textFadeOutMobile 0.5s ease-out 3.4s forwards;
   }
 
   .text-block h1 {
     font-size: 40px;
     padding-bottom: 17px;
 
-    animation: textEinblenden 1.2s ease-out 1s forwards;
+    animation: textFadeIn 1.2s ease-out 1s forwards;
   }
 
   .text-block p {
     font-size: 20px;
 
-    animation: textEinblenden 1.2s ease-out 1s forwards;
+    animation: textFadeIn 1.2s ease-out 1s forwards;
   }
 
   .siegel-wrapper {
@@ -422,14 +422,14 @@ main {
     width: 160px;
     height: 160px;
 
-    animation: siegelEinfliegen 1s ease-out 3.9s forwards;
+    animation: badgeFadeIn 1s ease-out 3.9s forwards;
   }
 
   .siegel-text {
-    animation: siegelDrehen 12s linear 4.9s infinite;
+    animation: badgeRotate 12s linear 4.9s infinite;
   }
 
-  @keyframes textAusblendenMobile {
+  @keyframes textFadeOutMobile {
     0% {
       opacity: 1;
     }
@@ -439,7 +439,7 @@ main {
     }
   }
 
-  @keyframes vorhangZiehtNachLinksMobile {
+  @keyframes curtainSlideLeftMobile {
     0% {
       transform: scale(1.787, 1.2);
     }
@@ -449,7 +449,7 @@ main {
     }
   }
 
-  @keyframes vorhangZiehtNachOben {
+  @keyframes curtainSlideUp {
     0% {
       transform: scale(1, 1);
     }
