@@ -132,7 +132,7 @@ main {
 }
 
 
-.siegel-wrapper {
+.badge-wrapper {
   position: absolute;
   left: 444px;
   top: 284px;
@@ -145,14 +145,14 @@ main {
   animation: badgeFadeIn 0.8s ease-out 2.2s forwards;
 }
 
-.siegel-bg,
-.siegel-flag,
-.siegel-text {
+.badge-bg,
+.badge-flag,
+.badge-text {
   position: absolute;
   display: block;
 }
 
-.siegel-bg {
+.badge-bg {
   top: 0;
   left: 0;
   width: 100%;
@@ -161,7 +161,7 @@ main {
   z-index: 1;
 }
 
-.siegel-flag {
+.badge-flag {
   top: 34.375%;
   left: 34.375%;
   width: 31.25%;
@@ -170,7 +170,7 @@ main {
   z-index: 2;
 }
 
-.siegel-text {
+.badge-text {
   top: 8.75%;
   left: 8.75%;
   width: 82.5%;
@@ -325,7 +325,7 @@ main {
     font-size: 22px;
   }
 
-  .siegel-wrapper {
+  .badge-wrapper {
     left: 362px;
     top: 232px;
 
@@ -414,7 +414,7 @@ main {
     animation: textFadeIn 1.2s ease-out 1s forwards;
   }
 
-  .siegel-wrapper {
+  .badge-wrapper {
     left: 71px;
     top: 121px;
 
@@ -424,7 +424,7 @@ main {
     animation: badgeFadeIn 1s ease-out 3.9s forwards;
   }
 
-  .siegel-text {
+  .badge-text {
     animation: badgeRotate 12s linear 4.9s infinite;
   }
 
@@ -507,7 +507,7 @@ main {
 }
 
 
-/* Der Rahmen um alles */
+/* The frame around everything */
 .slider-radiobuttons {
   margin: 0 auto;
   position: relative;
@@ -523,7 +523,7 @@ main {
 }
 
 
-.streifen {
+.stripe {
   display: flex;
   width: 400%;
   height: 100%;
@@ -542,7 +542,7 @@ main {
   padding: 54px 38px;
 }
 
-/* Die Bilder */
+/* The images */
 .slide1 {
   background-image: url("../assets/img/woman-beach.png");
 }
@@ -559,7 +559,7 @@ main {
   background-image: url("../assets/img/mountain-fuji.jpg");
 }
 
-/* Der Kasten mit dem Text */
+/* The box with the text */
 .text {
   width: 880px;
   max-width: 100%;
@@ -583,7 +583,7 @@ main {
 }
 
 
-.punkte {
+.dots {
   position: absolute;
   bottom: 24px;
   left: 50%;
@@ -592,7 +592,7 @@ main {
   gap: 8px;
 }
 
-.punkt {
+.dot {
   width: 16px;
   height: 16px;
   border-radius: 16px;
@@ -602,33 +602,33 @@ main {
 }
 
 
-/* wohin der Streifen rutscht */
-#s1:checked~.streifen {
+/* where the stripe slides to */
+#s1:checked~.stripe {
   transform: translateX(0);
 }
 
-#s2:checked~.streifen {
+#s2:checked~.stripe {
   transform: translateX(-25%);
 }
 
-#s3:checked~.streifen {
+#s3:checked~.stripe {
   transform: translateX(-50%);
 }
 
-#s4:checked~.streifen {
+#s4:checked~.stripe {
   transform: translateX(-75%);
 }
 
-/* Der passende Punkt wird gelb und länglich */
-#s1:checked~.punkte .p1,
-#s2:checked~.punkte .p2,
-#s3:checked~.punkte .p3,
-#s4:checked~.punkte .p4 {
+/* The matching dot turns yellow and wide */
+#s1:checked~.dots .p1,
+#s2:checked~.dots .p2,
+#s3:checked~.dots .p3,
+#s4:checked~.dots .p4 {
   width: 36px;
   background: #F1C953;
 }
 
-/* Rsponsiv : 769px bis 1300px */
+/* Responsive: 769px to 1300px */
 @media (max-width: 1300px) {
 
   .text h3 {
@@ -644,7 +644,7 @@ main {
   }
 }
 
-/* MOBILE: 320px bis 768px */
+/* MOBILE: 320px to 768px */
 @media (max-width: 768px) {
 
   .highlights-head {
@@ -690,25 +690,25 @@ main {
     overflow: hidden;
   }
 
-  .punkte {
+  .dots {
     bottom: 29px;
     gap: 22px;
   }
 
-  .punkt {
+  .dot {
     width: 28px;
     height: 28px;
     border-radius: 28px;
   }
 
-  #s1:checked~.punkte .p1,
-  #s2:checked~.punkte .p2,
-  #s3:checked~.punkte .p3,
-  #s4:checked~.punkte .p4 {
+  #s1:checked~.dots .p1,
+  #s2:checked~.dots .p2,
+  #s3:checked~.dots .p3,
+  #s4:checked~.dots .p4 {
     width: 40px;
   }
 
-  /* Welcher Teil vom Bild zu sehen ist (0% = links, 100% = rechts) */
+  /* Which part of the image is visible (0% = left, 100% = right) */
   .slide1 {
     background-position: 30% center;
   }
@@ -772,9 +772,9 @@ summary {
   justify-content: space-between;
   align-items: center;
   padding: 16px 14px;
-  /* Das gesamte Element ignoriert Klicks */
+  /* The whole element ignores clicks */
   pointer-events: none;
-  /* verhindert Textmarkierung, da pointer-event: none */
+  /* prevents text selection, because of pointer-event: none */
   user-select: none;
 }
 
@@ -786,7 +786,7 @@ summary {
 }
 
 .faq-trigger {
-  /* dieser Bereich reagiert wieder auf Klicks */
+  /* this area reacts to clicks again */
   pointer-events: auto;
   cursor: pointer;
   width: 24px;
@@ -794,7 +794,7 @@ summary {
   transition: transform 500ms;
 }
 
-/* Rotation des Pfeils, wenn das Element geöffnet ist */
+/* Rotate the arrow when the element is open */
 details[open] .faq-trigger {
   transform: rotate(-180deg);
 }
@@ -829,7 +829,7 @@ details[open]::details-content {
   block-size: auto;
 }
 
-/* Responsiv */
+/* Responsive */
 
 @media screen and (min-width:1200px) {
   .faq-section {
@@ -883,7 +883,7 @@ details[open]::details-content {
   }
 }
 
-/* Responsiv index */
+/* Responsive index */
 
 @media screen and (min-width: 481px) and (max-width: 1280px) {
   main {
@@ -1238,10 +1238,10 @@ details[open]::details-content {
 .checkbox-acceptance-pp .agree-checkbox {
   appearance: none;
   -webkit-appearance: none;
-  flex-shrink: 0; /* Verhindert, dass die Box bei langem Text gequetscht wird */
+  flex-shrink: 0; /* Prevents the box from being squeezed by long text */
   width: 18px;
   height: 18px;
-  margin-top: 2px; /* Optische Anpassung an die erste Textzeile */
+  margin-top: 2px; /* Visual alignment with the first line of text */
   border: 1px solid rgba(84, 55, 13, 1);
   border-radius: 4px;
   background-color: #ffffff;

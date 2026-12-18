@@ -67,7 +67,7 @@ article {
     color: rgba(84, 55, 13, 1);
 }
 
-.autor-card {
+.author-card {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -80,13 +80,13 @@ article {
     background-color: rgba(78, 164, 135, 0.2);
 }
 
-.autor-card>img {
+.author-card>img {
     width: 120px;
     height: 120px;
     border-radius: 50%;
 }
 
-.autor-name {
+.author-name {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -107,7 +107,7 @@ article {
     color: rgba(84, 55, 13, 1);
 }
 
-.autor-text {
+.author-text {
     font-family: palanquin;
     font-weight: 400;
     color: rgba(84, 55, 13, 1);
@@ -341,7 +341,7 @@ article {
         flex-direction: column;
     }
 
-    .autor-card {
+    .author-card {
         flex-direction: row;
         width: 100%;
         height: auto;
@@ -374,7 +374,7 @@ article {
         gap: 40px;
     }
 
-    .autor-card {
+    .author-card {
         flex-direction: row;
         width: 100%;
         height: auto;
@@ -478,12 +478,12 @@ article {
         gap: 16px;
     }
 
-    .autor-card {
+    .author-card {
         width: 100%;
         height: auto;
     }
 
-    .autor-name {
+    .author-name {
         padding-bottom: 8px;
     }
 

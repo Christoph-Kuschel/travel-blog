@@ -40,7 +40,7 @@ header{
     color: #F2C94C;
 }
 
-/* Hover-Animation*/
+/* Hover animation */
 
 .nav-header > a::after{
     content: '';
@@ -145,13 +145,13 @@ footer {
     display: block;
 }
 
-/* Menü unten nur auf dem Handy sichtbar */
+/* Bottom menu only visible on mobile */
 
 .tab-bar {
     display: none;
 }
 
-/*RESPONSIVE: Header und Footer*/
+/*RESPONSIVE: Header and Footer*/
 
 @media screen and (min-width: 1440px) {
     .header-menu {
@@ -163,7 +163,7 @@ footer {
     }
 }
 
-/* TABLET: bis 1260px  */
+/* TABLET: up to 1260px  */
 
 @media (max-width: 1260px) {
 
@@ -185,13 +185,13 @@ footer {
         gap: 40px;
     }
 
-    /* kein Zeilenumbruch in "Travel Blog 2026" */
+    /* no line break in "Travel Blog 2026" */
     .copyright-icon {
         white-space: nowrap;
     }
 }
 
-/*  KLEINES TABLET: bis 900px  */
+/*  SMALL TABLET: up to 900px  */
 
 @media (max-width: 900px) {
 
@@ -213,16 +213,16 @@ footer {
     }
 }
 
-/* HANDY: bis 600px */
+/* MOBILE: up to 600px */
 
 @media (max-width: 600px) {
 
-    /* Platz unten frei lassen, damit das feste Menü nichts verdeckt */
+    /* leave space at the bottom so the fixed menu does not cover anything */
     body {
         padding-bottom: 88px;
     }
 
-    /* Header: nur das Logo in der Mitte */
+    /* Header: only the logo in the middle */
     header {
         height: 70px;
         padding: 0;
@@ -239,7 +239,7 @@ footer {
         width: 52px;
     }
 
-    /* Das Menü oben verschwinde und ist jetzt unten in der gelben Leiste */
+    /* The top menu disappears and is now at the bottom in the yellow bar */
     .nav-header {
         display: none;
     }
@@ -278,7 +278,7 @@ footer {
         height: 24px;
     }
 
-    /* Gelbe Menüleiste unten, bleibt immer sichtbar */
+    /* Yellow menu bar at the bottom, always visible */
     .tab-bar {
         position: fixed;
         bottom: 0;
@@ -301,7 +301,7 @@ footer {
     }
 }
 
-/*  HANDYS: bis 360px  */
+/*  SMALL PHONES: up to 360px  */
 
 @media (max-width: 360px) {
 

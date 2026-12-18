@@ -26,7 +26,7 @@ p {
     color: rgba(84, 55, 13, 1);
 }
 
-.impressum-section {
+.imprint-section {
   min-height: calc(100vh - 256px);
   display: flex;
   flex-direction: column;
@@ -36,7 +36,7 @@ p {
   font-family: Palanquin;
 }
 
-.impressum--contakt {
+.imprint-contact {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -44,20 +44,20 @@ p {
   font-family: Palanquin;
 }
 
-.impressum--contakt a {
+.imprint-contact a {
   text-decoration: none;
   color: rgba(61, 61, 61, 1);
   font-size: 16px;
 
 }
 
-.impressum--contakt a:hover {
+.imprint-contact a:hover {
   text-decoration: underline;
   text-decoration-color: rgba(241, 201, 83, 1);
   transform: scale(1.05);
 }
 
-.impressum-section h2 {
+.imprint-section h2 {
   margin-top: 32px;
 }
 
