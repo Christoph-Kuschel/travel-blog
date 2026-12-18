@@ -28,7 +28,6 @@ header{
     font-weight: 700;
 }
 
-
 .nav-header > a{
     position: relative;
     display: inline-block;
@@ -43,7 +42,6 @@ header{
 
 /* Hover-Animation*/
 
-
 .nav-header > a::after{
     content: '';
     position: absolute;
@@ -53,7 +51,6 @@ header{
     background-repeat: no-repeat;
     transition: width 0.4s ease;
 }
-
 
 .highlights-hover-line::after{
     height: 18px;
@@ -73,7 +70,6 @@ header{
     background-size: 92px 11px;
 }
 
-
 .highlights-hover-line:hover::after{
     width: 121px;
 }
@@ -85,16 +81,6 @@ header{
 .contact-hover-line:hover::after{
     width: 92px;
 }
-
-
-
-
-
-
-
-
-
-
 
 footer {
     height: 152px;
@@ -112,7 +98,6 @@ footer {
     color: white;
 
     font-family: 'Palanquin';
-
 }
 
 .copyright-icon {
@@ -160,13 +145,11 @@ footer {
     display: block;
 }
 
-
 /* Menü unten nur auf dem Handy sichtbar */
 
 .tab-bar {
     display: none;
 }
-
 
 /*RESPONSIVE: Header und Footer*/
 
@@ -208,7 +191,6 @@ footer {
     }
 }
 
-
 /*  KLEINES TABLET: bis 900px  */
 
 @media (max-width: 900px) {
@@ -230,7 +212,6 @@ footer {
         height: 28px;
     }
 }
-
 
 /* HANDY: bis 600px */
 
@@ -263,7 +244,6 @@ footer {
         display: none;
     }
 
-    
     footer {
         height: auto;
         padding: 30px 24px 26px 24px;
@@ -320,7 +300,6 @@ footer {
         width: auto;
     }
 }
-
 
 /*  HANDYS: bis 360px  */
 

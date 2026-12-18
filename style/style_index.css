@@ -41,7 +41,6 @@ main {
   z-index: 0;
 }
 
-
 .svg-layer {
   position: absolute;
   top: 0;
@@ -469,7 +468,6 @@ main {
 }
 
 
-
 .highlights-head {
   display: flex;
   flex-direction: column;
@@ -604,7 +602,6 @@ main {
 }
 
 
-
 /* wohin der Streifen rutscht */
 #s1:checked~.streifen {
   transform: translateX(0);
@@ -728,13 +725,6 @@ main {
     background-position: 60% center;
   }
 }
-
-
-
-
-
-
-
 
 /* FAQ */
 .faq-headline {
@@ -892,10 +882,6 @@ details[open]::details-content {
     gap: 16px;
   }
 }
-
-
-
-
 
 /* Responsiv index */
 
