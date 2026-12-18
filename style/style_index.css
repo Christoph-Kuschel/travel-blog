@@ -918,7 +918,7 @@ details[open]::details-content {
   flex-direction: column;
   align-items: center;
 
-  @media screen and (min-width: 320px) and (max-width: 500px) {
+  @media screen and (max-width: 500px) {
     padding: 70px 18px;
   }
 
@@ -950,7 +950,7 @@ details[open]::details-content {
 .contact-form-header>p {
   padding-top: 24px;
 
-  @media screen and (min-width: 320px) and (max-width: 500px) {
+  @media screen and (max-width: 500px) {
     display: none;
   }
 
@@ -970,7 +970,7 @@ details[open]::details-content {
   font-weight: 700;
   color: rgba(78, 164, 135, 1);
 
-  @media screen and (min-width: 320px) and (max-width: 500px) {
+  @media screen and (max-width: 500px) {
     height: 40px;
     width: 241px;
     font-size: 2rem;
@@ -992,7 +992,7 @@ details[open]::details-content {
   height: 48px;
   width: 48px;
 
-  @media screen and (min-width: 320px) and (max-width: 500px) {
+  @media screen and (max-width: 500px) {
     height: 40px;
     width: 40px;
   }
@@ -1012,7 +1012,7 @@ details[open]::details-content {
   display: flex;
   flex-direction: column;
 
-  @media screen and (min-width: 320px) and (max-width: 500px) {
+  @media screen and (max-width: 500px) {
     padding-top: 32px;
   }
 
@@ -1036,7 +1036,7 @@ details[open]::details-content {
   color: rgba(84, 55, 13, 1);
   line-height: 120%;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     width: 280px;
     flex-direction: column;
     justify-content: center;
@@ -1073,7 +1073,7 @@ details[open]::details-content {
   border-bottom: 1px solid rgba(84, 55, 13, 1);
   outline: none;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     width: 280px;
   }
 
@@ -1108,7 +1108,7 @@ details[open]::details-content {
   border-bottom: 1px solid rgba(84, 55, 13, 1);
   outline: none;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     width: 280px;
   }
   
@@ -1130,7 +1130,7 @@ details[open]::details-content {
   flex-direction: column;
   justify-content: space-between;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     margin-top: 20px;
   }
 
@@ -1160,7 +1160,7 @@ details[open]::details-content {
   color: rgba(84, 55, 13, 1);
   line-height: 120%;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     margin-top: 90px;
     width: 280px;
   }
@@ -1191,7 +1191,7 @@ details[open]::details-content {
   border-bottom: 1px solid rgba(84, 55, 13, 1);
   outline: none;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     width: 280px;
   }
 
@@ -1221,7 +1221,7 @@ details[open]::details-content {
   color: rgba(84, 55, 13, 1);
   line-height: 120%;
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     margin-top: 25px;
     width: 280px;
   }
@@ -1330,7 +1330,7 @@ details[open]::details-content {
   border-radius: 40px;
   border: 1px solid rgba(48, 48, 48, 0.5);
 
-  @media screen and (min-width: 320px) and (max-width: 374px) {
+  @media screen and (max-width: 374px) {
     margin-top: 85px;
   }
 

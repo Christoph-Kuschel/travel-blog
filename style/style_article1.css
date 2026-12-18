@@ -9,7 +9,7 @@
     padding: 88px 120px;
     display: flex;
     flex-direction: column;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     padding: 24px 15px;
 }
 @media screen and (min-width: 375px) and (max-width: 500px) {
@@ -29,7 +29,7 @@
     justify-content: center;
     margin: 0 auto;
     gap: 40px;
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     flex-direction: column;
 }
 }
@@ -42,7 +42,7 @@
     gap: 8px;
     font-family: 'Palanquin';
     color: rgba(84, 55, 13, 1);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 248px;
     width: 280px;
     align-items: center;
@@ -69,7 +69,7 @@
     font-size: 2rem;
     font-weight: 400;
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     font-size: 1rem;
 }
 @media screen and (min-width: 375px) and (max-width: 500px) {
@@ -94,7 +94,7 @@ h2{
     font-weight: 600;
     color: rgba(78, 164, 135, 1);
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     font-size: 1rem;
 }
 @media screen and (min-width: 375px) and (max-width: 500px) {
@@ -114,7 +114,7 @@ h3{
     font-weight: 700;
     color: rgba(241, 201, 83, 1);
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     font-size: 2rem;
 }
 @media screen and (min-width: 375px) and (max-width: 500px) {
@@ -140,7 +140,7 @@ h3{
     font-weight: 400;
     color: rgba(84, 55, 13, 1);
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 46px;
     width: 280px;
     padding-top: 10px;
@@ -201,7 +201,7 @@ h3{
     align-items: center;
     border-radius: 30px;
     background-color: rgba(78, 146, 135, 0.2);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 328px;
     width: 280px;
     margin-top: 60px;
@@ -240,7 +240,7 @@ h3{
     flex-direction: column;
     align-items: center;
     gap: 12px;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     width: 280px;
 }
 @media screen and (min-width: 375px) and (max-width: 500px) {
@@ -263,7 +263,7 @@ h3{
     font-family: 'Arima';
     font-size: 1.125rem;
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 500px) {
+@media screen and (max-width: 500px) {
     font-size: 1rem;
 }
 }
@@ -283,7 +283,7 @@ h3{
     font-size: 1rem;
     font-weight: 400;
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 114px;
     width: 280px;
     font-size: 0.8rem;
@@ -311,7 +311,7 @@ h3{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     margin-top: 40px;
     padding-top: 40px;
     padding-bottom: 0;
@@ -340,7 +340,7 @@ h4{
     font-size: 2rem;
     font-weight: 600;
     color: rgba(84, 55, 13, 1);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     font-size: 1rem;
 }
 @media screen and (min-width: 375px) and (max-width: 500px) {
@@ -360,7 +360,7 @@ h4{
     display: flex;
     align-items: center;
     justify-content: center;
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     display: none;
 }
 }
@@ -387,7 +387,7 @@ h4{
 
 .slider_a{
     display: none;
-@media screen and (min-width: 320px) and (max-width: 500px) {
+@media screen and (max-width: 500px) {
     position: relative;
     height: 400px;
     width: 200px;
@@ -420,13 +420,13 @@ h4{
 }
 
 .slider_a input[type="radio"]{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     display: none;
 } 
 }
 
 .slider_a_wrapper{
-@media screen and (min-width: 320px) and (max-width: 500px) {
+@media screen and (max-width: 500px) {
     z-index: 1;
     position: absolute;
     height: 293px;
@@ -459,7 +459,7 @@ h4{
 }
 
 .slider_a_element{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     height: 100%;
     width: calc(100% / 5);
     border-radius: 16px;
@@ -467,7 +467,7 @@ h4{
 }
 
 .slider-page-indicators{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -477,7 +477,7 @@ h4{
 }
 
 .slider-page-indicators label{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     display: inline-block;
     height: 22px;
     width: 22px;
@@ -492,45 +492,45 @@ h4{
 #three:checked ~ .slider-page-indicators label[for="three"],
 #four:checked ~ .slider-page-indicators label[for="four"],
 #five:checked ~ .slider-page-indicators label[for="five"]{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     width: 40px;
     background-color: rgba(78, 164, 135, 1);
 }   
 }
 
 .slider_a input[value="one"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     transform: translateX(40%);
 }
 }
 
 .slider_a input[value="two"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     transform: translateX(20%);
 }
 }
 
 .slider_a input[value="three"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     transform: translateX(0%);
 }
 }
 
 .slider_a input[value="four"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     transform: translateX(-20%);
 }
 }
 
 .slider_a input[value="five"]:checked~.slider_a_wrapper{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     transform: translateX(-40%);
 }
 }
 
 
 .slider_a input[type="radio"]{
-@media screen and (min-width: 320px) and (max-width: 1300px) {
+@media screen and (max-width: 1300px) {
     height: 22px;
     width: 22px;
     padding: 10px;
@@ -550,7 +550,7 @@ h4{
     font-weight: 400;
     color: rgba(61, 61, 61, 1);
     line-height: 120%;
-@media screen and (min-width: 320px) and (max-width: 500px) {
+@media screen and (max-width: 500px) {
     padding-top: 20px;
     font-size: 1rem;
     color: rgba(84, 55, 13, 1);
@@ -579,7 +579,7 @@ h4{
     font-size: 1.5rem;
     font-weight: 400;
     color: rgba(61, 61, 61, 1);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     padding: 40px 0px;
     font-size: 1rem;
     color: rgba(84, 55, 13, 1);
@@ -622,7 +622,7 @@ h4{
     width: 1130px;
     margin: 0 auto;
     padding: 88px 80px;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 320px;
     width: 260px;
     padding: 32px 8px;
@@ -660,7 +660,7 @@ h4{
     border-radius: 10px;
     background-color: rgba(78, 164, 135, 1);
     transform: rotateZ(-13.67deg);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 55px;
     width: 160px;
     margin-top: -8px;
@@ -688,7 +688,7 @@ h4{
 .pro-tipps-header > img{
     height: 50px;
     width: 50px;
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 45px;
     width: 45px;
 }
@@ -709,7 +709,7 @@ h4{
     color: rgba(61, 61, 61, 1);
     border-radius: 30px;
     background-color: rgba(78, 164, 135, 0.2);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     height: 280px;
     width: 250px;
     margin-left: 0;
@@ -757,7 +757,7 @@ h4{
     font-weight: 400;
     line-height: 120%;
     color: rgba(61, 61, 61, 1);
-@media screen and (min-width: 320px) and (max-width: 374px) {
+@media screen and (max-width: 374px) {
     margin-top: 32px;
     padding: 40px 8px;
     font-size: 1rem;
